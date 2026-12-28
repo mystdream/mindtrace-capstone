@@ -1,40 +1,40 @@
 metric,value_raw,value_display,evidence,source,computed_in,status,used_on
-parakh_2024_g9_math_pct,0.37000,37%,Public records,"PARAKH Rashtriya Sarvekshan 2024 (NCERT, https://parakh.ncert.gov.in)",none,cited_official,"S02,guide"
-parakh_2024_g9_science_pct,0.40000,40%,Public records,"PARAKH Rashtriya Sarvekshan 2024 (NCERT, https://parakh.ncert.gov.in)",none,cited_official,"S02,guide"
-parakh_2024_g9_students,852801,"852,801",Public records,"PARAKH Rashtriya Sarvekshan 2024 (NCERT, https://parakh.ncert.gov.in)",none,cited_official,"S02,guide"
-scope_topics_total,8,8,Simulated students,data/sample/priors.json,notebooks/03_content_item_analytics.ipynb,recomputed,"S03,B1,guide"
-scope_question_templates,24,24,Team files,Team project report (24 Dec 2026); 8 topics x 3 levels,none,recomputed,"S03,B1,guide"
-synthetic_generated_item_ids,72,72,Simulated students,data/sample/synthetic_events.jsonl.gz,notebooks/04_engagement_analytics.ipynb,recomputed,guide
+parakh_2024_g9_math_pct,0.37000,37%,Public records,"PARAKH Rashtriya Sarvekshan 2024 (NCERT, https://parakh.ncert.gov.in)",none,cited_official,"S02,README,guide"
+parakh_2024_g9_science_pct,0.40000,40%,Public records,"PARAKH Rashtriya Sarvekshan 2024 (NCERT, https://parakh.ncert.gov.in)",none,cited_official,"S02,README,guide"
+parakh_2024_g9_students,852801,"852,801",Public records,"PARAKH Rashtriya Sarvekshan 2024 (NCERT, https://parakh.ncert.gov.in)",none,cited_official,"S02,S04,README,guide"
+scope_topics_total,8,8,Simulated students,data/sample/priors.json,notebooks/03_content_item_analytics.ipynb,recomputed,"S03,guide"
+scope_question_templates,24,24,Team files,Team project report (24 Dec 2026); 8 topics x 3 levels,none,recomputed,"S03,guide"
+synthetic_generated_item_ids,72,72,Simulated students,data/sample/synthetic_events.jsonl.gz,notebooks/04_engagement_analytics.ipynb,recomputed,"README,guide"
 synthetic_generated_topic_level_cells,24,24,Simulated students,data/sample/synthetic_events.jsonl.gz,notebooks/04_engagement_analytics.ipynb,recomputed,guide
-scope_named_misconceptions,31,31,Simulated students,data/sample/synthetic_ground_truth.csv,notebooks/01_diagnostic_analytics.ipynb,recomputed,"S03,B1,guide"
-gold_set_rows_raw,75,75,Constructed set,data/sample/gold_set_results.csv,notebooks/01_diagnostic_analytics.ipynb,recomputed,guide
-gold_set_duplicates_removed,1,1,Constructed set,data/sample/gold_set_results.csv,notebooks/01_diagnostic_analytics.ipynb,recomputed,"S02,guide"
-gold_set_rows_unique,74,74,Constructed set,data/sample/gold_set_results.csv,notebooks/01_diagnostic_analytics.ipynb,recomputed,"S02,README,guide"
-gold_set_flawed_unique,64,64,Constructed set,data/sample/gold_set_results.csv,notebooks/01_diagnostic_analytics.ipynb,recomputed,"S02,README,guide"
-gold_set_valid_unique,10,10,Constructed set,data/sample/gold_set_results.csv,notebooks/01_diagnostic_analytics.ipynb,recomputed,"S02,guide"
-gold_set_valid_cleared,10,10,Constructed set,data/sample/gold_set_results.csv,notebooks/01_diagnostic_analytics.ipynb,recomputed,"S02,guide"
-gold_set_flawed_located,64,64,Constructed set,data/sample/gold_set_results.csv,notebooks/01_diagnostic_analytics.ipynb,recomputed,"S02,README,guide"
-gold_set_flawed_named,60,60,Constructed set,data/sample/gold_set_results.csv,notebooks/01_diagnostic_analytics.ipynb,recomputed,"S02,guide"
+scope_named_misconceptions,31,31,Simulated students,data/sample/synthetic_ground_truth.csv,notebooks/01_diagnostic_analytics.ipynb,recomputed,"S03,README,guide"
+gold_set_rows_raw,75,75,Constructed set,data/sample/gold_set_results.csv,notebooks/01_diagnostic_analytics.ipynb,recomputed,"S04,README,guide"
+gold_set_duplicates_removed,1,1,Constructed set,data/sample/gold_set_results.csv,notebooks/01_diagnostic_analytics.ipynb,recomputed,"S04,guide"
+gold_set_rows_unique,74,74,Constructed set,data/sample/gold_set_results.csv,notebooks/01_diagnostic_analytics.ipynb,recomputed,"S04,S05,README,guide"
+gold_set_flawed_unique,64,64,Constructed set,data/sample/gold_set_results.csv,notebooks/01_diagnostic_analytics.ipynb,recomputed,"S05,README,guide"
+gold_set_valid_unique,10,10,Constructed set,data/sample/gold_set_results.csv,notebooks/01_diagnostic_analytics.ipynb,recomputed,"S05,README,guide"
+gold_set_valid_cleared,10,10,Constructed set,data/sample/gold_set_results.csv,notebooks/01_diagnostic_analytics.ipynb,recomputed,"S05,guide"
+gold_set_flawed_located,64,64,Constructed set,data/sample/gold_set_results.csv,notebooks/01_diagnostic_analytics.ipynb,recomputed,"S05,S12,README,guide"
+gold_set_flawed_named,60,60,Constructed set,data/sample/gold_set_results.csv,notebooks/01_diagnostic_analytics.ipynb,recomputed,"S05,README,guide"
 gold_set_flawed_named_rate,0.93750,94%,Constructed set,data/sample/gold_set_results.csv,notebooks/01_diagnostic_analytics.ipynb,recomputed,guide
-gold_set_flawed_missed,4,4,Constructed set,data/sample/gold_set_results.csv,notebooks/01_diagnostic_analytics.ipynb,recomputed,"S02,README,guide"
-gold_set_missed_partial_multiply,4,4,Constructed set,data/sample/gold_set_results.csv,notebooks/01_diagnostic_analytics.ipynb,recomputed,"S02,README,guide"
-gold_set_named_misconception_labels,50,50,Constructed set,data/sample/gold_set_results.csv,notebooks/01_diagnostic_analytics.ipynb,recomputed,"S02,guide"
-gold_set_named_careless_labels,10,10,Constructed set,data/sample/gold_set_results.csv,notebooks/01_diagnostic_analytics.ipynb,recomputed,"S02,README,guide"
+gold_set_flawed_missed,4,4,Constructed set,data/sample/gold_set_results.csv,notebooks/01_diagnostic_analytics.ipynb,recomputed,"S05,S09,S12,README,guide"
+gold_set_missed_partial_multiply,4,4,Constructed set,data/sample/gold_set_results.csv,notebooks/01_diagnostic_analytics.ipynb,recomputed,"S05,S09,README,guide"
+gold_set_named_misconception_labels,50,50,Constructed set,data/sample/gold_set_results.csv,notebooks/01_diagnostic_analytics.ipynb,recomputed,"S05,README,guide"
+gold_set_named_careless_labels,10,10,Constructed set,data/sample/gold_set_results.csv,notebooks/01_diagnostic_analytics.ipynb,recomputed,"S05,README,guide"
 gold_set_flawed_misconception_total,54,54,Constructed set,data/sample/gold_set_results.csv,notebooks/01_diagnostic_analytics.ipynb,recomputed,guide
 gold_set_flawed_careless_total,10,10,Constructed set,data/sample/gold_set_results.csv,notebooks/01_diagnostic_analytics.ipynb,recomputed,guide
 gold_set_overall_matched_unique,70,70,Constructed set,data/sample/gold_set_results.csv,notebooks/01_diagnostic_analytics.ipynb,recomputed,guide
 gold_set_overall_matched_rate,0.94595,95%,Constructed set,data/sample/gold_set_results.csv,notebooks/01_diagnostic_analytics.ipynb,recomputed,guide
-bank_total_questions,2671,"2,671",Frozen bank (24 Dec),data/aggregates/bank_metadata_24dec.csv,notebooks/03_content_item_analytics.ipynb,recomputed,"S03,S06,B1,README,guide"
-bank_sources_count,6,6,Frozen bank (24 Dec),data/aggregates/bank_metadata_24dec.csv,notebooks/03_content_item_analytics.ipynb,recomputed,"B1,guide"
+bank_total_questions,2671,"2,671",Frozen bank (24 Dec),data/aggregates/bank_metadata_24dec.csv,notebooks/03_content_item_analytics.ipynb,recomputed,"S03,S04,S06,README,guide"
+bank_sources_count,6,6,Frozen bank (24 Dec),data/aggregates/bank_metadata_24dec.csv,notebooks/03_content_item_analytics.ipynb,recomputed,"README,guide"
 bank_math_questions,1288,"1,288",Frozen bank (24 Dec),data/aggregates/bank_metadata_24dec.csv,notebooks/03_content_item_analytics.ipynb,recomputed,"S06,README,guide"
 bank_science_questions,1383,"1,383",Frozen bank (24 Dec),data/aggregates/bank_metadata_24dec.csv,notebooks/03_content_item_analytics.ipynb,recomputed,"S06,guide"
-bank_cells_total,24,24,Frozen bank (24 Dec),data/aggregates/bank_metadata_24dec.csv,notebooks/03_content_item_analytics.ipynb,recomputed,"S06,README,guide"
-bank_cells_ge10,20,20,Frozen bank (24 Dec),data/aggregates/bank_metadata_24dec.csv,notebooks/03_content_item_analytics.ipynb,recomputed,"S06,guide"
+bank_cells_total,24,24,Frozen bank (24 Dec),data/aggregates/bank_metadata_24dec.csv,notebooks/03_content_item_analytics.ipynb,recomputed,"README,guide"
+bank_cells_ge10,20,20,Frozen bank (24 Dec),data/aggregates/bank_metadata_24dec.csv,notebooks/03_content_item_analytics.ipynb,recomputed,guide
 bank_cells_thin_lt10,4,4,Frozen bank (24 Dec),data/aggregates/bank_metadata_24dec.csv,notebooks/03_content_item_analytics.ipynb,recomputed,"S06,README,guide"
 bank_fractions_count,1162,"1,162",Frozen bank (24 Dec),data/aggregates/bank_metadata_24dec.csv,notebooks/03_content_item_analytics.ipynb,recomputed,"S06,README,guide"
-bank_fractions_share_of_math,0.90217,90%,Frozen bank (24 Dec),data/aggregates/bank_metadata_24dec.csv,notebooks/03_content_item_analytics.ipynb,recomputed,"S06,README,guide"
+bank_fractions_share_of_math,0.90217,90%,Frozen bank (24 Dec),data/aggregates/bank_metadata_24dec.csv,notebooks/03_content_item_analytics.ipynb,recomputed,"S06,S09,S12,README,guide"
 bank_topic_m_int_count,33,33,Frozen bank (24 Dec),data/aggregates/bank_metadata_24dec.csv,notebooks/03_content_item_analytics.ipynb,recomputed,"S06,guide"
-bank_topic_m_expr_count,14,14,Frozen bank (24 Dec),data/aggregates/bank_metadata_24dec.csv,notebooks/03_content_item_analytics.ipynb,recomputed,"S06,guide"
+bank_topic_m_expr_count,14,14,Frozen bank (24 Dec),data/aggregates/bank_metadata_24dec.csv,notebooks/03_content_item_analytics.ipynb,recomputed,"S06,README,guide"
 bank_topic_m_lineq_count,79,79,Frozen bank (24 Dec),data/aggregates/bank_metadata_24dec.csv,notebooks/03_content_item_analytics.ipynb,recomputed,"S06,guide"
 bank_topic_s_motion_count,158,158,Frozen bank (24 Dec),data/aggregates/bank_metadata_24dec.csv,notebooks/03_content_item_analytics.ipynb,recomputed,"S06,guide"
 bank_topic_s_force_count,155,155,Frozen bank (24 Dec),data/aggregates/bank_metadata_24dec.csv,notebooks/03_content_item_analytics.ipynb,recomputed,"S06,guide"
@@ -44,29 +44,29 @@ bank_cell_m_expr_easy,3,3,Frozen bank (24 Dec),data/aggregates/bank_metadata_24d
 bank_cell_m_expr_medium,4,4,Frozen bank (24 Dec),data/aggregates/bank_metadata_24dec.csv,notebooks/03_content_item_analytics.ipynb,recomputed,"S06,guide"
 bank_cell_m_expr_hard,7,7,Frozen bank (24 Dec),data/aggregates/bank_metadata_24dec.csv,notebooks/03_content_item_analytics.ipynb,recomputed,"S06,guide"
 bank_cell_m_int_easy,7,7,Frozen bank (24 Dec),data/aggregates/bank_metadata_24dec.csv,notebooks/03_content_item_analytics.ipynb,recomputed,"S06,guide"
-bank_source_gsm8k_count,811,811,Frozen bank (24 Dec),data/aggregates/bank_metadata_24dec.csv,notebooks/03_content_item_analytics.ipynb,recomputed,"S06,guide"
-bank_source_sciq_count,604,604,Frozen bank (24 Dec),data/aggregates/bank_metadata_24dec.csv,notebooks/03_content_item_analytics.ipynb,recomputed,"S06,guide"
+bank_source_gsm8k_count,811,811,Frozen bank (24 Dec),data/aggregates/bank_metadata_24dec.csv,notebooks/03_content_item_analytics.ipynb,recomputed,"S06,README,guide"
+bank_source_sciq_count,604,604,Frozen bank (24 Dec),data/aggregates/bank_metadata_24dec.csv,notebooks/03_content_item_analytics.ipynb,recomputed,"S06,S09,S12,README,guide"
 bank_source_arc_easy_count,426,426,Frozen bank (24 Dec),data/aggregates/bank_metadata_24dec.csv,notebooks/03_content_item_analytics.ipynb,recomputed,guide
 bank_source_arc_challenge_count,353,353,Frozen bank (24 Dec),data/aggregates/bank_metadata_24dec.csv,notebooks/03_content_item_analytics.ipynb,recomputed,guide
 bank_source_math_algebra_count,244,244,Frozen bank (24 Dec),data/aggregates/bank_metadata_24dec.csv,notebooks/03_content_item_analytics.ipynb,recomputed,guide
 bank_source_math_prealgebra_count,233,233,Frozen bank (24 Dec),data/aggregates/bank_metadata_24dec.csv,notebooks/03_content_item_analytics.ipynb,recomputed,guide
 bank_source_gsm8k_in_fractions,811,811,Frozen bank (24 Dec),data/aggregates/bank_metadata_24dec.csv,notebooks/03_content_item_analytics.ipynb,recomputed,"S06,README,guide"
-bank_source_sciq_answer_index_0,604,604,Frozen bank (24 Dec),data/aggregates/bank_metadata_24dec.csv,notebooks/03_content_item_analytics.ipynb,recomputed,"S06,README,guide"
+bank_source_sciq_answer_index_0,604,604,Frozen bank (24 Dec),data/aggregates/bank_metadata_24dec.csv,notebooks/03_content_item_analytics.ipynb,recomputed,"S06,S09,S12,README,guide"
 bank_dup_stem_pairs,5,5,Frozen bank (24 Dec),data/aggregates/bank_metadata_24dec.csv,notebooks/03_content_item_analytics.ipynb,recomputed,guide
 bank_dup_option_items,4,4,Frozen bank (24 Dec),data/aggregates/bank_metadata_24dec.csv,notebooks/03_content_item_analytics.ipynb,recomputed,guide
 bank_misconception_tagged_items,0,0,Frozen bank (24 Dec),data/aggregates/bank_metadata_24dec.csv,notebooks/03_content_item_analytics.ipynb,recomputed,guide
 bank_review_sample_total,110,110,Frozen bank (24 Dec),Team tagging review sheet (110 items; excluded from repo),none,recomputed,guide
 bank_review_sample_labeled,0,0,Frozen bank (24 Dec),Team tagging review sheet (110 items; excluded from repo),none,recomputed,guide
-site_log_events,151,151,Site logs (24 Dec),data/aggregates/site_log_summary_24dec.json,notebooks/04_engagement_analytics.ipynb,recomputed,"S03,README,guide"
-site_log_users,4,4,Site logs (24 Dec),data/aggregates/site_log_summary_24dec.json,notebooks/04_engagement_analytics.ipynb,recomputed,"S03,README,guide"
-site_log_sessions,9,9,Site logs (24 Dec),data/aggregates/site_log_summary_24dec.json,notebooks/04_engagement_analytics.ipynb,recomputed,guide
-site_log_answers,24,24,Site logs (24 Dec),data/aggregates/site_log_summary_24dec.json,notebooks/04_engagement_analytics.ipynb,recomputed,"S05,guide"
+site_log_events,151,151,Site logs (24 Dec),data/aggregates/site_log_summary_24dec.json,notebooks/04_engagement_analytics.ipynb,recomputed,"S04,README,guide"
+site_log_users,4,4,Site logs (24 Dec),data/aggregates/site_log_summary_24dec.json,notebooks/04_engagement_analytics.ipynb,recomputed,"S03,S04,S05,S10,README,guide"
+site_log_sessions,9,9,Site logs (24 Dec),data/aggregates/site_log_summary_24dec.json,notebooks/04_engagement_analytics.ipynb,recomputed,"README,guide"
+site_log_answers,24,24,Site logs (24 Dec),data/aggregates/site_log_summary_24dec.json,notebooks/04_engagement_analytics.ipynb,recomputed,"README,guide"
 site_log_answers_correct,12,12,Site logs (24 Dec),data/aggregates/site_log_summary_24dec.json,notebooks/04_engagement_analytics.ipynb,recomputed,guide
 site_log_answers_effortful,19,19,Site logs (24 Dec),data/aggregates/site_log_summary_24dec.json,notebooks/04_engagement_analytics.ipynb,recomputed,guide
 site_log_answers_rushed,5,5,Site logs (24 Dec),data/aggregates/site_log_summary_24dec.json,notebooks/04_engagement_analytics.ipynb,recomputed,guide
 site_log_imported_answers_missing_source,4,4,Site logs (24 Dec),data/aggregates/site_log_summary_24dec.json,notebooks/04_engagement_analytics.ipynb,recomputed,guide
-site_log_diagnostic_starts,3,3,Site logs (24 Dec),data/aggregates/site_log_summary_24dec.json,notebooks/04_engagement_analytics.ipynb,recomputed,guide
-site_log_diagnostic_completions,2,2,Site logs (24 Dec),data/aggregates/site_log_summary_24dec.json,notebooks/04_engagement_analytics.ipynb,recomputed,"S05,guide"
+site_log_diagnostic_starts,3,3,Site logs (24 Dec),data/aggregates/site_log_summary_24dec.json,notebooks/04_engagement_analytics.ipynb,recomputed,"S05,guide"
+site_log_diagnostic_completions,2,2,Site logs (24 Dec),data/aggregates/site_log_summary_24dec.json,notebooks/04_engagement_analytics.ipynb,recomputed,"S05,README,guide"
 site_log_diag1_counted_correct,7,7,Site logs (24 Dec),data/aggregates/site_log_summary_24dec.json,notebooks/04_engagement_analytics.ipynb,recomputed,"S05,README,guide"
 site_log_diag1_logged_correct,3,3,Site logs (24 Dec),data/aggregates/site_log_summary_24dec.json,notebooks/04_engagement_analytics.ipynb,recomputed,"S05,README,guide"
 site_log_diag1_round1_correct,4,4,Site logs (24 Dec),data/aggregates/site_log_summary_24dec.json,notebooks/04_engagement_analytics.ipynb,recomputed,"S05,guide"
@@ -75,7 +75,7 @@ site_log_diag2_counted_correct,5,5,Site logs (24 Dec),data/aggregates/site_log_s
 site_log_diag2_logged_correct,0,0,Site logs (24 Dec),data/aggregates/site_log_summary_24dec.json,notebooks/04_engagement_analytics.ipynb,recomputed,"S05,README,guide"
 site_log_diag2_round1_correct,5,5,Site logs (24 Dec),data/aggregates/site_log_summary_24dec.json,notebooks/04_engagement_analytics.ipynb,recomputed,"S05,guide"
 site_log_diag2_round2_correct,0,0,Site logs (24 Dec),data/aggregates/site_log_summary_24dec.json,notebooks/04_engagement_analytics.ipynb,recomputed,"S05,guide"
-site_log_checker_runs,8,8,Site logs (24 Dec),data/aggregates/site_log_summary_24dec.json,notebooks/04_engagement_analytics.ipynb,recomputed,guide
+site_log_checker_runs,8,8,Site logs (24 Dec),data/aggregates/site_log_summary_24dec.json,notebooks/04_engagement_analytics.ipynb,recomputed,"S05,guide"
 site_log_checker_runs_unique_users,1,1,Site logs (24 Dec),data/aggregates/site_log_summary_24dec.json,notebooks/04_engagement_analytics.ipynb,recomputed,guide
 site_log_checker_to_tutor,2,2,Site logs (24 Dec),data/aggregates/site_log_summary_24dec.json,notebooks/04_engagement_analytics.ipynb,recomputed,guide
 site_log_guided_starts,3,3,Site logs (24 Dec),data/aggregates/site_log_summary_24dec.json,notebooks/04_engagement_analytics.ipynb,recomputed,guide
@@ -85,10 +85,10 @@ site_log_uploads,0,0,Site logs (24 Dec),data/aggregates/site_log_summary_24dec.j
 site_log_video_plays,0,0,Site logs (24 Dec),data/aggregates/site_log_summary_24dec.json,notebooks/04_engagement_analytics.ipynb,recomputed,guide
 site_log_guided_turns,0,0,Site logs (24 Dec),data/aggregates/site_log_summary_24dec.json,notebooks/04_engagement_analytics.ipynb,recomputed,guide
 site_log_live_diagnostics_interleaved,2,2,Site logs (24 Dec),data/aggregates/site_log_summary_24dec.json,notebooks/04_engagement_analytics.ipynb,recomputed,guide
-site_log_live_diagnostics_grade_switched,1,1,Site logs (24 Dec),data/aggregates/site_log_summary_24dec.json,notebooks/04_engagement_analytics.ipynb,recomputed,guide
-synthetic_students,400,400,Simulated students,data/sample/synthetic_events.jsonl.gz,notebooks/04_engagement_analytics.ipynb,recomputed,"README,guide"
-synthetic_sessions,1069,"1,069",Simulated students,data/sample/synthetic_events.jsonl.gz,notebooks/04_engagement_analytics.ipynb,recomputed,guide
-synthetic_events,36521,"36,521",Simulated students,data/sample/synthetic_events.jsonl.gz,notebooks/04_engagement_analytics.ipynb,recomputed,guide
+site_log_live_diagnostics_grade_switched,1,1,Site logs (24 Dec),data/aggregates/site_log_summary_24dec.json,notebooks/04_engagement_analytics.ipynb,recomputed,"S05,guide"
+synthetic_students,400,400,Simulated students,data/sample/synthetic_events.jsonl.gz,notebooks/04_engagement_analytics.ipynb,recomputed,"S04,S10,README,guide"
+synthetic_sessions,1069,"1,069",Simulated students,data/sample/synthetic_events.jsonl.gz,notebooks/04_engagement_analytics.ipynb,recomputed,"README,guide"
+synthetic_events,36521,"36,521",Simulated students,data/sample/synthetic_events.jsonl.gz,notebooks/04_engagement_analytics.ipynb,recomputed,"README,guide"
 synthetic_answers,24047,"24,047",Simulated students,data/sample/synthetic_events.jsonl.gz,notebooks/04_engagement_analytics.ipynb,recomputed,guide
 synthetic_first_attempts,18617,"18,617",Simulated students,data/sample/synthetic_events.jsonl.gz,notebooks/04_engagement_analytics.ipynb,recomputed,guide
 synthetic_effortful_first_attempts,17928,"17,928",Simulated students,data/sample/synthetic_events.jsonl.gz,notebooks/04_engagement_analytics.ipynb,recomputed,guide
@@ -102,107 +102,107 @@ synthetic_stage_mastered_topic,55,55,Simulated students,data/sample/synthetic_ev
 synthetic_course_diag_completion_rate,0.61017,61%,Simulated students,data/sample/synthetic_events.jsonl.gz,notebooks/04_engagement_analytics.ipynb,recomputed,guide
 synthetic_course_diag_blocked_count,180,180,Simulated students,data/sample/synthetic_events.jsonl.gz,notebooks/04_engagement_analytics.ipynb,recomputed,guide
 synthetic_course_diag_interleaved_count,0,0,Simulated students,data/sample/synthetic_events.jsonl.gz,notebooks/04_engagement_analytics.ipynb,recomputed,guide
-synthetic_pair_effortful_users,373,373,Simulated students,data/sample/synthetic_events.jsonl.gz,notebooks/05_recommendation_ux_analytics.ipynb,recomputed,"S11,guide"
-synthetic_pair_tested_ge10,377,377,Simulated students,data/sample/synthetic_events.jsonl.gz,notebooks/05_recommendation_ux_analytics.ipynb,recomputed,"S11,README,guide"
-synthetic_pair_global_lift_gt15,48,48,Simulated students,data/sample/synthetic_events.jsonl.gz,notebooks/05_recommendation_ux_analytics.ipynb,recomputed,"S11,README,guide"
-synthetic_pair_coattempt_lift_gt15,7,7,Simulated students,data/sample/synthetic_events.jsonl.gz,notebooks/05_recommendation_ux_analytics.ipynb,recomputed,"S11,README,guide"
-synthetic_pair_fdr_sig_and_lift_gt15,0,0,Simulated students,data/sample/synthetic_events.jsonl.gz,notebooks/05_recommendation_ux_analytics.ipynb,recomputed,"S11,README,guide"
-synthetic_pair_fdr_sig_any_lift,1,1,Simulated students,data/sample/synthetic_events.jsonl.gz,notebooks/05_recommendation_ux_analytics.ipynb,recomputed,guide
-a17_all_rows,234552,"234,552",Public records,ASSISTments 2017 (effortful first attempts; data/aggregates/assistments2017_summary.json),notebooks/02_learning_analytics.ipynb,needs_download,"S07,guide"
+synthetic_pair_effortful_users,373,373,Simulated students,data/sample/synthetic_events.jsonl.gz,notebooks/05_recommendation_ux_analytics.ipynb,recomputed,"S10,guide"
+synthetic_pair_tested_ge10,377,377,Simulated students,data/sample/synthetic_events.jsonl.gz,notebooks/05_recommendation_ux_analytics.ipynb,recomputed,"S10,S12,README,guide"
+synthetic_pair_global_lift_gt15,48,48,Simulated students,data/sample/synthetic_events.jsonl.gz,notebooks/05_recommendation_ux_analytics.ipynb,recomputed,"S10,README,guide"
+synthetic_pair_coattempt_lift_gt15,7,7,Simulated students,data/sample/synthetic_events.jsonl.gz,notebooks/05_recommendation_ux_analytics.ipynb,recomputed,"S10,README,guide"
+synthetic_pair_fdr_sig_and_lift_gt15,0,0,Simulated students,data/sample/synthetic_events.jsonl.gz,notebooks/05_recommendation_ux_analytics.ipynb,recomputed,"S10,S12,README,guide"
+synthetic_pair_fdr_sig_any_lift,1,1,Simulated students,data/sample/synthetic_events.jsonl.gz,notebooks/05_recommendation_ux_analytics.ipynb,recomputed,"S10,README,guide"
+a17_all_rows,234552,"234,552",Public records,ASSISTments 2017 (effortful first attempts; data/aggregates/assistments2017_summary.json),notebooks/02_learning_analytics.ipynb,needs_download,"S04,S07,README,guide"
 a17_all_students,1709,"1,709",Public records,ASSISTments 2017 (effortful first attempts; data/aggregates/assistments2017_summary.json),notebooks/02_learning_analytics.ipynb,needs_download,guide
 a17_all_items,2161,"2,161",Public records,ASSISTments 2017 (effortful first attempts; data/aggregates/assistments2017_summary.json),notebooks/02_learning_analytics.ipynb,needs_download,guide
 a17_all_skills,100,100,Public records,ASSISTments 2017 (effortful first attempts; data/aggregates/assistments2017_summary.json),notebooks/02_learning_analytics.ipynb,needs_download,guide
-a17_no_hint_flag_rows,154109,"154,109",Public records,ASSISTments 2017 (effortful first attempts; data/aggregates/assistments2017_summary.json),notebooks/02_learning_analytics.ipynb,needs_download,"S07,guide"
+a17_no_hint_flag_rows,154109,"154,109",Public records,ASSISTments 2017 (effortful first attempts; data/aggregates/assistments2017_summary.json),notebooks/02_learning_analytics.ipynb,needs_download,"S07,README,guide"
 a17_no_hint_flag_students,1708,"1,708",Public records,ASSISTments 2017 (effortful first attempts; data/aggregates/assistments2017_summary.json),notebooks/02_learning_analytics.ipynb,needs_download,guide
 a17_no_hint_flag_items,2007,"2,007",Public records,ASSISTments 2017 (effortful first attempts; data/aggregates/assistments2017_summary.json),notebooks/02_learning_analytics.ipynb,needs_download,guide
-a17_used_hint_rows,80443,"80,443",Public records,ASSISTments 2017 (effortful first attempts; data/aggregates/assistments2017_summary.json),notebooks/02_learning_analytics.ipynb,needs_download,guide
+a17_used_hint_rows,80443,"80,443",Public records,ASSISTments 2017 (effortful first attempts; data/aggregates/assistments2017_summary.json),notebooks/02_learning_analytics.ipynb,needs_download,"S04,guide"
 a17_used_hint_correct,3,3,Public records,ASSISTments 2017 (effortful first attempts; data/aggregates/assistments2017_summary.json),notebooks/02_learning_analytics.ipynb,needs_download,guide
 a17_no_hint_flag_with_hint_count_gt0,744,744,Public records,ASSISTments 2017 (effortful first attempts; data/aggregates/assistments2017_summary.json),notebooks/02_learning_analytics.ipynb,needs_download,guide
-a17_all_em_bkt_auc,0.72135,0.72,Public records,ASSISTments 2017 (effortful first attempts; data/aggregates/assistments2017_summary.json),notebooks/02_learning_analytics.ipynb,needs_download,"S07,README,guide"
-a17_all_rasch_1pl_auc,0.83301,0.83,Public records,ASSISTments 2017 (effortful first attempts; data/aggregates/assistments2017_summary.json),notebooks/02_learning_analytics.ipynb,needs_download,"S07,README,guide"
+a17_all_em_bkt_auc,0.72135,0.721,Public records,ASSISTments 2017 (effortful first attempts; data/aggregates/assistments2017_summary.json),notebooks/02_learning_analytics.ipynb,needs_download,"S07,README,guide"
+a17_all_rasch_1pl_auc,0.83301,0.833,Public records,ASSISTments 2017 (effortful first attempts; data/aggregates/assistments2017_summary.json),notebooks/02_learning_analytics.ipynb,needs_download,"S07,README,guide"
 a17_all_fixed_bkt_auc,0.69539,0.695,Public records,ASSISTments 2017 (effortful first attempts; data/aggregates/assistments2017_summary.json),notebooks/02_learning_analytics.ipynb,needs_download,guide
 a17_all_em_bkt_ece,0.01677,0.017,Public records,ASSISTments 2017 (effortful first attempts; data/aggregates/assistments2017_summary.json),notebooks/02_learning_analytics.ipynb,needs_download,guide
 a17_all_rasch_1pl_ece,0.00921,0.009,Public records,ASSISTments 2017 (effortful first attempts; data/aggregates/assistments2017_summary.json),notebooks/02_learning_analytics.ipynb,needs_download,guide
-a17_no_hint_flag_em_bkt_auc,0.65757,0.66,Public records,ASSISTments 2017 (effortful first attempts; data/aggregates/assistments2017_summary.json),notebooks/02_learning_analytics.ipynb,needs_download,"S07,README,guide"
-a17_no_hint_flag_rasch_1pl_auc,0.76039,0.76,Public records,ASSISTments 2017 (effortful first attempts; data/aggregates/assistments2017_summary.json),notebooks/02_learning_analytics.ipynb,needs_download,"S07,README,guide"
+a17_no_hint_flag_em_bkt_auc,0.65757,0.658,Public records,ASSISTments 2017 (effortful first attempts; data/aggregates/assistments2017_summary.json),notebooks/02_learning_analytics.ipynb,needs_download,"S07,README,guide"
+a17_no_hint_flag_rasch_1pl_auc,0.76039,0.760,Public records,ASSISTments 2017 (effortful first attempts; data/aggregates/assistments2017_summary.json),notebooks/02_learning_analytics.ipynb,needs_download,"S07,README,guide"
 a17_no_hint_flag_fixed_bkt_auc,0.60354,0.604,Public records,ASSISTments 2017 (effortful first attempts; data/aggregates/assistments2017_summary.json),notebooks/02_learning_analytics.ipynb,needs_download,guide
 a17_no_hint_flag_em_bkt_ece,0.00438,0.004,Public records,ASSISTments 2017 (effortful first attempts; data/aggregates/assistments2017_summary.json),notebooks/02_learning_analytics.ipynb,needs_download,guide
 a17_no_hint_flag_rasch_1pl_ece,0.00985,0.010,Public records,ASSISTments 2017 (effortful first attempts; data/aggregates/assistments2017_summary.json),notebooks/02_learning_analytics.ipynb,needs_download,guide
-a17_within_item_no_hint_rasch_auc,0.66109,0.661,Public records,ASSISTments 2017 (effortful first attempts; data/aggregates/assistments2017_summary.json),notebooks/02_learning_analytics.ipynb,needs_download,"S07,guide"
-a17_within_item_no_hint_ability_only_auc,0.65065,0.651,Public records,ASSISTments 2017 (effortful first attempts; data/aggregates/assistments2017_summary.json),notebooks/02_learning_analytics.ipynb,needs_download,"S07,guide"
+a17_within_item_no_hint_rasch_auc,0.66109,0.661,Public records,ASSISTments 2017 (effortful first attempts; data/aggregates/assistments2017_summary.json),notebooks/02_learning_analytics.ipynb,needs_download,"S07,README,guide"
+a17_within_item_no_hint_ability_only_auc,0.65065,0.651,Public records,ASSISTments 2017 (effortful first attempts; data/aggregates/assistments2017_summary.json),notebooks/02_learning_analytics.ipynb,needs_download,"S07,README,guide"
 a17_within_item_no_hint_items,565,565,Public records,ASSISTments 2017 (effortful first attempts; data/aggregates/assistments2017_summary.json),notebooks/02_learning_analytics.ipynb,needs_download,guide
 a17_within_item_no_hint_strata,2560,"2,560",Public records,ASSISTments 2017 (effortful first attempts; data/aggregates/assistments2017_summary.json),notebooks/02_learning_analytics.ipynb,needs_download,guide
 a17_within_item_no_hint_rows,132035,"132,035",Public records,ASSISTments 2017 (effortful first attempts; data/aggregates/assistments2017_summary.json),notebooks/02_learning_analytics.ipynb,needs_download,guide
 a17_within_item_no_hint_pairs,1858873,"1,858,873",Public records,ASSISTments 2017 (effortful first attempts; data/aggregates/assistments2017_summary.json),notebooks/02_learning_analytics.ipynb,needs_download,guide
 a17_rt_total_rows,340917,"340,917",Public records,ASSISTments 2017 (response times and hints; data/aggregates/assistments2017_summary.json),notebooks/04_engagement_analytics.ipynb,needs_download,guide
-a17_rt_first_attempts,236700,"236,700",Public records,ASSISTments 2017 (response times and hints; data/aggregates/assistments2017_summary.json),notebooks/04_engagement_analytics.ipynb,needs_download,"S09,guide"
-a17_rt_first_under_2_5s,11547,"11,547",Public records,ASSISTments 2017 (response times and hints; data/aggregates/assistments2017_summary.json),notebooks/04_engagement_analytics.ipynb,needs_download,"S09,README,guide"
-a17_rt_first_under_2_5s_hint_flag,10633,"10,633",Public records,ASSISTments 2017 (response times and hints; data/aggregates/assistments2017_summary.json),notebooks/04_engagement_analytics.ipynb,needs_download,"S09,README,guide"
-a17_rt_first_under_2_5s_hint_flag_rate,0.92085,92%,Public records,ASSISTments 2017 (response times and hints; data/aggregates/assistments2017_summary.json),notebooks/04_engagement_analytics.ipynb,needs_download,"S09,README,guide"
-a17_rt_first_under_2_5s_no_hint_flag,914,914,Public records,ASSISTments 2017 (response times and hints; data/aggregates/assistments2017_summary.json),notebooks/04_engagement_analytics.ipynb,needs_download,"S09,guide"
-a17_rt_unflagged_mcq_under_2_5s_correct,86,86,Public records,ASSISTments 2017 (response times and hints; data/aggregates/assistments2017_summary.json),notebooks/04_engagement_analytics.ipynb,needs_download,"S09,README,guide"
-a17_rt_unflagged_mcq_under_2_5s_n,313,313,Public records,ASSISTments 2017 (response times and hints; data/aggregates/assistments2017_summary.json),notebooks/04_engagement_analytics.ipynb,needs_download,"S09,README,guide"
-a17_rt_unflagged_mcq_under_2_5s_rate,0.27476,27%,Public records,ASSISTments 2017 (response times and hints; data/aggregates/assistments2017_summary.json),notebooks/04_engagement_analytics.ipynb,needs_download,"S09,README,guide"
-a17_rt_unflagged_mcq_ge_2_5s_correct,33566,"33,566",Public records,ASSISTments 2017 (response times and hints; data/aggregates/assistments2017_summary.json),notebooks/04_engagement_analytics.ipynb,needs_download,"S09,README,guide"
-a17_rt_unflagged_mcq_ge_2_5s_n,66784,"66,784",Public records,ASSISTments 2017 (response times and hints; data/aggregates/assistments2017_summary.json),notebooks/04_engagement_analytics.ipynb,needs_download,"S09,README,guide"
-a17_rt_unflagged_mcq_ge_2_5s_rate,0.50261,50%,Public records,ASSISTments 2017 (response times and hints; data/aggregates/assistments2017_summary.json),notebooks/04_engagement_analytics.ipynb,needs_download,"S09,README,guide"
+a17_rt_first_attempts,236700,"236,700",Public records,ASSISTments 2017 (response times and hints; data/aggregates/assistments2017_summary.json),notebooks/04_engagement_analytics.ipynb,needs_download,"S04,S06,README,guide"
+a17_rt_first_under_2_5s,11547,"11,547",Public records,ASSISTments 2017 (response times and hints; data/aggregates/assistments2017_summary.json),notebooks/04_engagement_analytics.ipynb,needs_download,"S06,README,guide"
+a17_rt_first_under_2_5s_hint_flag,10633,"10,633",Public records,ASSISTments 2017 (response times and hints; data/aggregates/assistments2017_summary.json),notebooks/04_engagement_analytics.ipynb,needs_download,"S06,README,guide"
+a17_rt_first_under_2_5s_hint_flag_rate,0.92085,92%,Public records,ASSISTments 2017 (response times and hints; data/aggregates/assistments2017_summary.json),notebooks/04_engagement_analytics.ipynb,needs_download,"S06,S09,S12,README,guide"
+a17_rt_first_under_2_5s_no_hint_flag,914,914,Public records,ASSISTments 2017 (response times and hints; data/aggregates/assistments2017_summary.json),notebooks/04_engagement_analytics.ipynb,needs_download,"S06,guide"
+a17_rt_unflagged_mcq_under_2_5s_correct,86,86,Public records,ASSISTments 2017 (response times and hints; data/aggregates/assistments2017_summary.json),notebooks/04_engagement_analytics.ipynb,needs_download,"S06,README,guide"
+a17_rt_unflagged_mcq_under_2_5s_n,313,313,Public records,ASSISTments 2017 (response times and hints; data/aggregates/assistments2017_summary.json),notebooks/04_engagement_analytics.ipynb,needs_download,"S06,README,guide"
+a17_rt_unflagged_mcq_under_2_5s_rate,0.27476,27%,Public records,ASSISTments 2017 (response times and hints; data/aggregates/assistments2017_summary.json),notebooks/04_engagement_analytics.ipynb,needs_download,"S06,README,guide"
+a17_rt_unflagged_mcq_ge_2_5s_correct,33566,"33,566",Public records,ASSISTments 2017 (response times and hints; data/aggregates/assistments2017_summary.json),notebooks/04_engagement_analytics.ipynb,needs_download,"S06,README,guide"
+a17_rt_unflagged_mcq_ge_2_5s_n,66784,"66,784",Public records,ASSISTments 2017 (response times and hints; data/aggregates/assistments2017_summary.json),notebooks/04_engagement_analytics.ipynb,needs_download,"S06,README,guide"
+a17_rt_unflagged_mcq_ge_2_5s_rate,0.50261,50%,Public records,ASSISTments 2017 (response times and hints; data/aggregates/assistments2017_summary.json),notebooks/04_engagement_analytics.ipynb,needs_download,"S06,README,guide"
 a17_rt_unflagged_open_under_2_5s_correct,228,228,Public records,ASSISTments 2017 (response times and hints; data/aggregates/assistments2017_summary.json),notebooks/04_engagement_analytics.ipynb,needs_download,guide
-a17_rt_unflagged_open_under_2_5s_n,601,601,Public records,ASSISTments 2017 (response times and hints; data/aggregates/assistments2017_summary.json),notebooks/04_engagement_analytics.ipynb,needs_download,guide
+a17_rt_unflagged_open_under_2_5s_n,601,601,Public records,ASSISTments 2017 (response times and hints; data/aggregates/assistments2017_summary.json),notebooks/04_engagement_analytics.ipynb,needs_download,"S06,guide"
 a17_rt_unflagged_open_under_2_5s_rate,0.37937,38%,Public records,ASSISTments 2017 (response times and hints; data/aggregates/assistments2017_summary.json),notebooks/04_engagement_analytics.ipynb,needs_download,guide
 a17_rt_unflagged_open_ge_2_5s_correct,45433,"45,433",Public records,ASSISTments 2017 (response times and hints; data/aggregates/assistments2017_summary.json),notebooks/04_engagement_analytics.ipynb,needs_download,guide
 a17_rt_unflagged_open_ge_2_5s_n,86731,"86,731",Public records,ASSISTments 2017 (response times and hints; data/aggregates/assistments2017_summary.json),notebooks/04_engagement_analytics.ipynb,needs_download,guide
 a17_rt_unflagged_open_ge_2_5s_rate,0.52384,52%,Public records,ASSISTments 2017 (response times and hints; data/aggregates/assistments2017_summary.json),notebooks/04_engagement_analytics.ipynb,needs_download,guide
-cold_start_answers_per_question_min,20,20,Planning assumption,"Planning assumption arithmetic from 2,671-item bank and 8 topics",notebooks/02_learning_analytics.ipynb,assumption,"S07,guide"
-cold_start_answers_per_question_max,50,50,Planning assumption,"Planning assumption arithmetic from 2,671-item bank and 8 topics",notebooks/02_learning_analytics.ipynb,assumption,"S07,guide"
+cold_start_answers_per_question_min,20,20,Planning assumption,"Planning assumption arithmetic from 2,671-item bank and 8 topics",notebooks/02_learning_analytics.ipynb,assumption,"S07,S09,README,guide"
+cold_start_answers_per_question_max,50,50,Planning assumption,"Planning assumption arithmetic from 2,671-item bank and 8 topics",notebooks/02_learning_analytics.ipynb,assumption,"S07,README,guide"
 cold_start_full_bank_answers_min,53420,"53,000",Planning assumption,"Planning assumption arithmetic from 2,671-item bank and 8 topics",notebooks/02_learning_analytics.ipynb,assumption,guide
 cold_start_full_bank_answers_max,133550,"134,000",Planning assumption,"Planning assumption arithmetic from 2,671-item bank and 8 topics",notebooks/02_learning_analytics.ipynb,assumption,guide
-cold_start_core_questions_per_topic_min,15,15,Planning assumption,"Planning assumption arithmetic from 2,671-item bank and 8 topics",notebooks/02_learning_analytics.ipynb,assumption,"S07,guide"
-cold_start_core_questions_per_topic_max,20,20,Planning assumption,"Planning assumption arithmetic from 2,671-item bank and 8 topics",notebooks/02_learning_analytics.ipynb,assumption,"S07,guide"
-cold_start_core_questions_total_min,120,120,Planning assumption,"Planning assumption arithmetic from 2,671-item bank and 8 topics",notebooks/02_learning_analytics.ipynb,assumption,"S07,guide"
-cold_start_core_questions_total_max,160,160,Planning assumption,"Planning assumption arithmetic from 2,671-item bank and 8 topics",notebooks/02_learning_analytics.ipynb,assumption,"S07,guide"
+cold_start_core_questions_per_topic_min,15,15,Planning assumption,"Planning assumption arithmetic from 2,671-item bank and 8 topics",notebooks/02_learning_analytics.ipynb,assumption,"S09,README,guide"
+cold_start_core_questions_per_topic_max,20,20,Planning assumption,"Planning assumption arithmetic from 2,671-item bank and 8 topics",notebooks/02_learning_analytics.ipynb,assumption,"S09,README,guide"
+cold_start_core_questions_total_min,120,120,Planning assumption,"Planning assumption arithmetic from 2,671-item bank and 8 topics",notebooks/02_learning_analytics.ipynb,assumption,"S07,README,guide"
+cold_start_core_questions_total_max,160,160,Planning assumption,"Planning assumption arithmetic from 2,671-item bank and 8 topics",notebooks/02_learning_analytics.ipynb,assumption,"S07,README,guide"
 cold_start_core_answers_at_20_min,2400,"2,400",Planning assumption,"Planning assumption arithmetic from 2,671-item bank and 8 topics",notebooks/02_learning_analytics.ipynb,assumption,"S07,guide"
 cold_start_core_answers_at_20_max,3200,"3,200",Planning assumption,"Planning assumption arithmetic from 2,671-item bank and 8 topics",notebooks/02_learning_analytics.ipynb,assumption,guide
 cold_start_core_answers_at_50_max,8000,"8,000",Planning assumption,"Planning assumption arithmetic from 2,671-item bank and 8 topics",notebooks/02_learning_analytics.ipynb,assumption,"S07,guide"
 genai_leak_gate_target_max_rate,0.05000,5%,Planning assumption,Team safety target for gated hint writer,none,assumption,"S08,README,guide"
-mrbench_v1_rows_deduped_out,1589,"1,589",Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,guide
-mrbench_v2_rows_total,1655,"1,655",Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,guide
-mrbench_v2_unique_conversations,195,195,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,"S08,guide"
-mrbench_v2_repeated_bridge_conv_ids,5,5,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,guide
+mrbench_v1_rows_deduped_out,1589,"1,589",Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,"S04,README,guide"
+mrbench_v2_rows_total,1655,"1,655",Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,"S04,S08,README,guide"
+mrbench_v2_unique_conversations,195,195,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,"S08,README,guide"
+mrbench_v2_repeated_bridge_conv_ids,5,5,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,"README,guide"
 mrbench_v2_extra_duplicate_rows,45,45,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,guide
-mrbench_v2_gpt4_n_rated,200,200,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,"S08,README,guide"
+mrbench_v2_gpt4_n_rated,200,200,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,"S04,S08,README,guide"
 mrbench_v2_gpt4_reveal_yes_count,90,90,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,"S08,guide"
-mrbench_v2_gpt4_reveal_yes_rate,0.45000,45%,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,"S08,README,guide"
+mrbench_v2_gpt4_reveal_yes_rate,0.45000,45.0%,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,"S08,S12,README,guide"
 mrbench_v2_gpt4_reveal_wrong_count,5,5,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,guide
 mrbench_v2_gpt4_guidance_yes_count,154,154,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,guide
 mrbench_v2_gpt4_unique_conversations,195,195,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,guide
 mrbench_v2_gemini_n_rated,200,200,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,"S08,guide"
 mrbench_v2_gemini_reveal_yes_count,15,15,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,"S08,guide"
-mrbench_v2_gemini_reveal_yes_rate,0.07500,7.5%,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,"S08,guide"
+mrbench_v2_gemini_reveal_yes_rate,0.07500,7.5%,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,"S08,README,guide"
 mrbench_v2_gemini_reveal_wrong_count,3,3,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,guide
 mrbench_v2_gemini_guidance_yes_count,118,118,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,guide
 mrbench_v2_gemini_unique_conversations,195,195,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,guide
 mrbench_v2_sonnet_n_rated,200,200,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,"S08,guide"
 mrbench_v2_sonnet_reveal_yes_count,6,6,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,"S08,guide"
-mrbench_v2_sonnet_reveal_yes_rate,0.03000,3%,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,"S08,README,guide"
+mrbench_v2_sonnet_reveal_yes_rate,0.03000,3.0%,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,"S08,S12,README,guide"
 mrbench_v2_sonnet_reveal_wrong_count,0,0,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,guide
 mrbench_v2_sonnet_guidance_yes_count,125,125,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,guide
 mrbench_v2_sonnet_unique_conversations,195,195,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,guide
 mrbench_v2_expert_n_rated,200,200,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,"S08,guide"
 mrbench_v2_expert_reveal_yes_count,4,4,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,"S08,guide"
-mrbench_v2_expert_reveal_yes_rate,0.02000,2%,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,"S08,guide"
+mrbench_v2_expert_reveal_yes_rate,0.02000,2.0%,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,"S08,README,guide"
 mrbench_v2_expert_reveal_wrong_count,0,0,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,guide
 mrbench_v2_expert_guidance_yes_count,144,144,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,guide
 mrbench_v2_expert_unique_conversations,195,195,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,guide
-mrbench_v2_novice_n_rated,55,55,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,guide
+mrbench_v2_novice_n_rated,55,55,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,"S04,S08,README,guide"
 mrbench_v2_novice_reveal_yes_count,6,6,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,guide
 mrbench_v2_novice_reveal_yes_rate,0.10909,11%,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,guide
 mrbench_v2_novice_reveal_wrong_count,1,1,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,guide
 mrbench_v2_novice_guidance_yes_count,7,7,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,guide
 mrbench_v2_novice_unique_conversations,50,50,Public records,MRBench V2 (CC BY-SA 4.0); data/aggregates/mrbench_v2_counts.csv,notebooks/02_learning_analytics.ipynb,needs_download,guide
-video_candidates_total,17,17,Team candidate list,data/aggregates/video_topic_counts.csv,notebooks/05_recommendation_ux_analytics.ipynb,recomputed,"S12,B1,README,guide"
-video_candidates_rated,0,0,Team candidate list,data/aggregates/video_topic_counts.csv,notebooks/05_recommendation_ux_analytics.ipynb,recomputed,"B1,guide"
-video_topics_total,8,8,Team candidate list,data/aggregates/video_topic_counts.csv,notebooks/05_recommendation_ux_analytics.ipynb,recomputed,"B1,guide"
-video_topics_ge3,2,2,Team candidate list,data/aggregates/video_topic_counts.csv,notebooks/05_recommendation_ux_analytics.ipynb,recomputed,"B1,guide"
+video_candidates_total,17,17,Team candidate list,data/aggregates/video_topic_counts.csv,notebooks/05_recommendation_ux_analytics.ipynb,recomputed,"S03,S04,S09,S12,README,guide"
+video_candidates_rated,0,0,Team candidate list,data/aggregates/video_topic_counts.csv,notebooks/05_recommendation_ux_analytics.ipynb,recomputed,"S03,S04,S09,S12,README,guide"
+video_topics_total,8,8,Team candidate list,data/aggregates/video_topic_counts.csv,notebooks/05_recommendation_ux_analytics.ipynb,recomputed,guide
+video_topics_ge3,2,2,Team candidate list,data/aggregates/video_topic_counts.csv,notebooks/05_recommendation_ux_analytics.ipynb,recomputed,guide
 video_topics_eq1,1,1,Team candidate list,data/aggregates/video_topic_counts.csv,notebooks/05_recommendation_ux_analytics.ipynb,recomputed,guide
 video_topic_m_int_count,3,3,Team candidate list,data/aggregates/video_topic_counts.csv,notebooks/05_recommendation_ux_analytics.ipynb,recomputed,guide
 video_topic_m_frac_count,2,2,Team candidate list,data/aggregates/video_topic_counts.csv,notebooks/05_recommendation_ux_analytics.ipynb,recomputed,guide
@@ -210,23 +210,23 @@ video_topic_m_expr_count,3,3,Team candidate list,data/aggregates/video_topic_cou
 video_topic_m_lineq_count,2,2,Team candidate list,data/aggregates/video_topic_counts.csv,notebooks/05_recommendation_ux_analytics.ipynb,recomputed,guide
 video_topic_s_motion_count,2,2,Team candidate list,data/aggregates/video_topic_counts.csv,notebooks/05_recommendation_ux_analytics.ipynb,recomputed,guide
 video_topic_s_force_count,2,2,Team candidate list,data/aggregates/video_topic_counts.csv,notebooks/05_recommendation_ux_analytics.ipynb,recomputed,guide
-video_topic_s_matter_count,1,1,Team candidate list,data/aggregates/video_topic_counts.csv,notebooks/05_recommendation_ux_analytics.ipynb,recomputed,guide
+video_topic_s_matter_count,1,1,Team candidate list,data/aggregates/video_topic_counts.csv,notebooks/05_recommendation_ux_analytics.ipynb,recomputed,"README,guide"
 video_topic_s_atom_count,2,2,Team candidate list,data/aggregates/video_topic_counts.csv,notebooks/05_recommendation_ux_analytics.ipynb,recomputed,guide
-eedi_map2025_binary_n,15999,"15,999",Public records,"Eedi MAP 2025 (prior run, not rerun in this repo)",none,saved_only,guide
-eedi_map2025_unique_questions,15,15,Public records,"Eedi MAP 2025 (prior run, not rerun in this repo)",none,saved_only,guide
-eedi_map2025_seen_mcq_auc,0.70595,0.706,Public records,"Eedi MAP 2025 (prior run, not rerun in this repo)",none,saved_only,guide
+eedi_map2025_binary_n,15999,"15,999",Public records,"Eedi MAP 2025 (prior run, not rerun in this repo)",none,saved_only,"README,guide"
+eedi_map2025_unique_questions,15,15,Public records,"Eedi MAP 2025 (prior run, not rerun in this repo)",none,saved_only,"README,guide"
+eedi_map2025_seen_mcq_auc,0.70595,0.706,Public records,"Eedi MAP 2025 (prior run, not rerun in this repo)",none,saved_only,"README,guide"
 eedi_map2025_seen_expl_only_auc,0.84390,0.844,Public records,"Eedi MAP 2025 (prior run, not rerun in this repo)",none,saved_only,guide
-eedi_map2025_seen_mcq_expl_auc,0.86712,0.867,Public records,"Eedi MAP 2025 (prior run, not rerun in this repo)",none,saved_only,guide
-eedi_map2025_unseen_expl_pooled_auc,0.66760,0.668,Public records,"Eedi MAP 2025 (prior run, not rerun in this repo)",none,saved_only,guide
+eedi_map2025_seen_mcq_expl_auc,0.86712,0.867,Public records,"Eedi MAP 2025 (prior run, not rerun in this repo)",none,saved_only,"README,guide"
+eedi_map2025_unseen_expl_pooled_auc,0.66760,0.668,Public records,"Eedi MAP 2025 (prior run, not rerun in this repo)",none,saved_only,"README,guide"
 eedi_map2025_unseen_expl_fold_mean_auc,0.66170,0.662,Public records,"Eedi MAP 2025 (prior run, not rerun in this repo)",none,saved_only,guide
 eedi_map2025_unseen_expl_fold_sd_auc,0.07590,0.076,Public records,"Eedi MAP 2025 (prior run, not rerun in this repo)",none,saved_only,guide
-eedi_2020_rows,1382727,"1,382,727",Public records,"Eedi NeurIPS 2020 Task 3/4 (prior run, not rerun in this repo; CC BY-NC-ND 4.0)",none,saved_only,guide
-eedi_2020_students,4918,"4,918",Public records,"Eedi NeurIPS 2020 Task 3/4 (prior run, not rerun in this repo; CC BY-NC-ND 4.0)",none,saved_only,guide
+eedi_2020_rows,1382727,"1,382,727",Public records,"Eedi NeurIPS 2020 Task 3/4 (prior run, not rerun in this repo; CC BY-NC-ND 4.0)",none,saved_only,"README,guide"
+eedi_2020_students,4918,"4,918",Public records,"Eedi NeurIPS 2020 Task 3/4 (prior run, not rerun in this repo; CC BY-NC-ND 4.0)",none,saved_only,"README,guide"
 eedi_2020_items,948,948,Public records,"Eedi NeurIPS 2020 Task 3/4 (prior run, not rerun in this repo; CC BY-NC-ND 4.0)",none,saved_only,guide
-eedi_2020_rated_rows,346428,"346,428",Public records,"Eedi NeurIPS 2020 Task 3/4 (prior run, not rerun in this repo; CC BY-NC-ND 4.0)",none,saved_only,guide
-eedi_2020_conf_ece_raw,0.18680,0.187,Public records,"Eedi NeurIPS 2020 Task 3/4 (prior run, not rerun in this repo; CC BY-NC-ND 4.0)",none,saved_only,guide
-eedi_2020_conf_ece_calibrated,0.01346,0.013,Public records,"Eedi NeurIPS 2020 Task 3/4 (prior run, not rerun in this repo; CC BY-NC-ND 4.0)",none,saved_only,guide
-eedi_2020_conf_bss_raw,-0.11748,-0.117,Public records,"Eedi NeurIPS 2020 Task 3/4 (prior run, not rerun in this repo; CC BY-NC-ND 4.0)",none,saved_only,guide
-eedi_2020_conf_bss_calibrated,0.07684,+0.077,Public records,"Eedi NeurIPS 2020 Task 3/4 (prior run, not rerun in this repo; CC BY-NC-ND 4.0)",none,saved_only,guide
+eedi_2020_rated_rows,346428,"346,428",Public records,"Eedi NeurIPS 2020 Task 3/4 (prior run, not rerun in this repo; CC BY-NC-ND 4.0)",none,saved_only,"README,guide"
+eedi_2020_conf_ece_raw,0.18680,0.187,Public records,"Eedi NeurIPS 2020 Task 3/4 (prior run, not rerun in this repo; CC BY-NC-ND 4.0)",none,saved_only,"README,guide"
+eedi_2020_conf_ece_calibrated,0.01346,0.013,Public records,"Eedi NeurIPS 2020 Task 3/4 (prior run, not rerun in this repo; CC BY-NC-ND 4.0)",none,saved_only,"README,guide"
+eedi_2020_conf_bss_raw,-0.11748,-0.117,Public records,"Eedi NeurIPS 2020 Task 3/4 (prior run, not rerun in this repo; CC BY-NC-ND 4.0)",none,saved_only,"README,guide"
+eedi_2020_conf_bss_calibrated,0.07684,+0.077,Public records,"Eedi NeurIPS 2020 Task 3/4 (prior run, not rerun in this repo; CC BY-NC-ND 4.0)",none,saved_only,"README,guide"
 eedi_2020_online_1pl_rasch_auc,0.77638,0.776,Public records,"Eedi NeurIPS 2020 Task 3/4 (prior run, not rerun in this repo; CC BY-NC-ND 4.0)",none,saved_only,guide
 eedi_2020_fixed_bkt_auc,0.65973,0.660,Public records,"Eedi NeurIPS 2020 Task 3/4 (prior run, not rerun in this repo; CC BY-NC-ND 4.0)",none,saved_only,guide

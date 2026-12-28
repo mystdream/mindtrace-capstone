@@ -351,9 +351,12 @@ def test_metrics_summary_schema_and_statuses() -> None:
     assert set(df["status"].unique()).issubset(VALID_STATUSES)
     assert df["value_raw"].notna().all()
     assert np.isfinite(df["value_raw"]).all()
-    for _, row in df[df["status"] == "saved_only"].iterrows():
-        targets = {tok.strip() for tok in str(row["used_on"]).split(",")}
-        assert all(tok == "guide" for tok in targets)
+    valid_slide_toks = {f"S{i:02d}" for i in range(1, 13)} | {"README", "guide"}
+    for _, row in df.iterrows():
+        targets = {tok.strip() for tok in str(row["used_on"]).split(",") if tok.strip()}
+        assert targets and targets.issubset(valid_slide_toks), (row["metric"], row["used_on"])
+        if row["status"] == "saved_only":
+            assert targets.issubset({"guide", "README"}), (row["metric"], row["used_on"])
 
 
 def test_aggregates_have_no_text_or_id_columns() -> None:
@@ -398,7 +401,7 @@ def test_io_offline_messages_and_raw_switch(tmp_path: Path, capsys: pytest.Captu
     assert all(str(tmp_path) not in line and str(REPO_ROOT) not in line for line in lines)
 
     raw_mr = tmp_path / "data" / "raw" / "mrbench_tutor_turns.csv"
-    raw_mr.write_text("version,conversation_id,tutor,reveal_answer,guidance\nV2,c1,GPT4,No,Yes\n", encoding="utf-8")
+    raw_mr.write_text("version,conversation_id,source_dataset,tutor,reveal_answer,guidance\nV2,c1,Bridge,GPT4,No,Yes\n", encoding="utf-8")
     df_mr, mode_raw = io.load_mrbench(tmp_path)
     raw_lines = capsys.readouterr().out.splitlines()
     assert mode_raw == "raw" and len(df_mr) == 1
@@ -422,6 +425,12 @@ def test_metrics_mastery_and_plots_unit_helpers(tmp_path: Path) -> None:
     assert q[1] <= q[0] <= q[2] <= 1.0
     empty_df, empty_sum = metrics.misconception_pair_lift([])
     assert empty_df.empty and empty_sum["pairs_tested"] == 0
+
+    assert io.find_repo_root(REPO_ROOT / "src") == REPO_ROOT
+    with pytest.raises(FileNotFoundError):
+        io.find_repo_root(tmp_path)
+    l0_e, pt_e, ps_e, pg_e = mastery.fit_em_bkt(np.array([], dtype=int), np.array([], dtype=int), np.array([], dtype=int), 3)
+    assert len(l0_e) == len(pt_e) == len(ps_e) == len(pg_e) == 3
 
     rows = [
         {"sid": u, "item_id": i, "skill": f"s{i % 2}", "ts_sec": float(t), "orig_order": t, "y": int((u + i) % 2 == 0)}
@@ -480,31 +489,145 @@ def test_metric_matches_summary(
         if name.startswith("mrbench_"):
             raw_name = io.RAW_FILENAMES["mrbench"]
             if not io.has_raw_file(raw_name):
-                pytest.skip(f"loaded from data/aggregates/mrbench_v2_counts.csv; place {raw_name} in data/raw/ to recompute")
+                agg_mr = io.load_mrbench(quiet=True)[0]
+                key_map = {"gpt4": "GPT4", "gemini": "Gemini", "sonnet": "Sonnet", "expert": "Expert", "novice": "Novice"}
+                if name == "mrbench_v2_rows_total":
+                    assert int(agg_mr["n_rated"].sum()) == int(round(expected))
+                elif name == "mrbench_v2_unique_conversations":
+                    assert int(agg_mr["unique_conversations"].max()) == int(round(expected))
+                else:
+                    for k_low, t_name in key_map.items():
+                        pref = f"mrbench_v2_{k_low}_"
+                        if name.startswith(pref):
+                            col = name[len(pref):]
+                            val = float(agg_mr.loc[agg_mr["tutor"] == t_name, col].iloc[0])
+                            assert val == pytest.approx(expected, abs=ABS_TOL, rel=0.0)
+                            break
+                pytest.skip(f"checked against data/aggregates/mrbench_v2_counts.csv; place {raw_name} in data/raw/ to recompute")
             if "mrbench" not in optional_raw_cache:
                 raw_df, _ = io.load_mrbench(quiet=True)
                 optional_raw_cache["mrbench"] = _compute_mrbench_raw(raw_df)
             assert optional_raw_cache["mrbench"][name] == pytest.approx(expected, abs=ABS_TOL, rel=0.0)
             return
 
-        if name.startswith("a17_rt_"):
-            raw_name = io.RAW_FILENAMES["a17_rt_hints"]
-            if not io.has_raw_file(raw_name):
-                pytest.skip(f"loaded from data/aggregates/assistments2017_summary.json; place {raw_name} in data/raw/ to recompute")
-            if "a17_rt" not in optional_raw_cache:
-                raw_df, _ = io.load_assistments_rt_hints(quiet=True)
-                optional_raw_cache["a17_rt"] = _compute_a17_rt_raw(raw_df)
-            assert optional_raw_cache["a17_rt"][name] == pytest.approx(expected, abs=ABS_TOL, rel=0.0)
-            return
-
         if name.startswith("a17_"):
-            raw_name = io.RAW_FILENAMES["a17_effortful"]
+            raw_key = "a17_rt_hints" if name.startswith("a17_rt_") else "a17_effortful"
+            raw_name = io.RAW_FILENAMES[raw_key]
             if not io.has_raw_file(raw_name):
-                pytest.skip(f"loaded from data/aggregates/assistments2017_summary.json; place {raw_name} in data/raw/ to recompute")
-            if "a17_eff" not in optional_raw_cache:
-                raw_df, _ = io.load_assistments_effortful(quiet=True)
-                optional_raw_cache["a17_eff"] = _compute_a17_effortful_raw(raw_df)
-            assert optional_raw_cache["a17_eff"][name] == pytest.approx(expected, abs=ABS_TOL, rel=0.0)
+                agg_a17 = io.load_assistments_effortful(quiet=True)[0]
+                cv_all, cv_nh = agg_a17["cv_all"], agg_a17["cv_no_hint_flag"]
+                wi, rt = agg_a17["within_item_no_hint_flag"], agg_a17["fast_first_attempts"]
+                a17_map = {
+                    "a17_all_rows": cv_all["n_rows"], "a17_all_students": cv_all["n_students"],
+                    "a17_all_items": cv_all["n_items"], "a17_all_skills": cv_all["n_skills"],
+                    "a17_no_hint_flag_rows": cv_nh["n_rows"], "a17_no_hint_flag_students": cv_nh["n_students"],
+                    "a17_no_hint_flag_items": cv_nh["n_items"],
+                    "a17_used_hint_rows": agg_a17["used_hint_count"],
+                    "a17_used_hint_correct": agg_a17["used_hint_correct"],
+                    "a17_no_hint_flag_with_hint_count_gt0": agg_a17["no_hint_flag_with_hint_count_gt0"],
+                    "a17_all_em_bkt_auc": cv_all["models"]["em_bkt"]["oof_auc"],
+                    "a17_all_rasch_1pl_auc": cv_all["models"]["online_1pl_rasch"]["oof_auc"],
+                    "a17_all_fixed_bkt_auc": cv_all["models"]["fixed_bkt"]["oof_auc"],
+                    "a17_all_em_bkt_ece": cv_all["models"]["em_bkt"]["oof_ece"],
+                    "a17_all_rasch_1pl_ece": cv_all["models"]["online_1pl_rasch"]["oof_ece"],
+                    "a17_no_hint_flag_em_bkt_auc": cv_nh["models"]["em_bkt"]["oof_auc"],
+                    "a17_no_hint_flag_rasch_1pl_auc": cv_nh["models"]["online_1pl_rasch"]["oof_auc"],
+                    "a17_no_hint_flag_fixed_bkt_auc": cv_nh["models"]["fixed_bkt"]["oof_auc"],
+                    "a17_no_hint_flag_em_bkt_ece": cv_nh["models"]["em_bkt"]["oof_ece"],
+                    "a17_no_hint_flag_rasch_1pl_ece": cv_nh["models"]["online_1pl_rasch"]["oof_ece"],
+                    "a17_within_item_no_hint_rasch_auc": wi["online_1pl_rasch"]["pair_weighted_auc"],
+                    "a17_within_item_no_hint_ability_only_auc": wi["ability_only_theta_pair_weighted_auc"],
+                    "a17_within_item_no_hint_items": wi["online_1pl_rasch"]["items"],
+                    "a17_within_item_no_hint_strata": wi["online_1pl_rasch"]["strata"],
+                    "a17_within_item_no_hint_rows": wi["online_1pl_rasch"]["rows"],
+                    "a17_within_item_no_hint_pairs": wi["online_1pl_rasch"]["pairs"],
+                    "a17_rt_total_rows": rt["total_rows"],
+                    "a17_rt_first_attempts": rt["first_attempts"],
+                    "a17_rt_first_under_2_5s": rt["under_2500ms"],
+                    "a17_rt_first_under_2_5s_hint_flag": rt["under_2500ms_with_hint_flag"],
+                    "a17_rt_first_under_2_5s_hint_flag_rate": rt["under_2500ms_with_hint_flag_rate"],
+                    "a17_rt_first_under_2_5s_no_hint_flag": rt["under_2500ms_no_hint_flag"],
+                    "a17_rt_unflagged_mcq_under_2_5s_correct": rt["unflagged_mcq_under_2500ms"]["correct"],
+                    "a17_rt_unflagged_mcq_under_2_5s_n": rt["unflagged_mcq_under_2500ms"]["n"],
+                    "a17_rt_unflagged_mcq_under_2_5s_rate": rt["unflagged_mcq_under_2500ms"]["rate"],
+                    "a17_rt_unflagged_mcq_ge_2_5s_correct": rt["unflagged_mcq_ge_2500ms"]["correct"],
+                    "a17_rt_unflagged_mcq_ge_2_5s_n": rt["unflagged_mcq_ge_2500ms"]["n"],
+                    "a17_rt_unflagged_mcq_ge_2_5s_rate": rt["unflagged_mcq_ge_2500ms"]["rate"],
+                    "a17_rt_unflagged_open_under_2_5s_correct": rt["unflagged_open_under_2500ms"]["correct"],
+                    "a17_rt_unflagged_open_under_2_5s_n": rt["unflagged_open_under_2500ms"]["n"],
+                    "a17_rt_unflagged_open_under_2_5s_rate": rt["unflagged_open_under_2500ms"]["rate"],
+                    "a17_rt_unflagged_open_ge_2_5s_correct": rt["unflagged_open_ge_2500ms"]["correct"],
+                    "a17_rt_unflagged_open_ge_2_5s_n": rt["unflagged_open_ge_2500ms"]["n"],
+                    "a17_rt_unflagged_open_ge_2_5s_rate": rt["unflagged_open_ge_2500ms"]["rate"],
+                }
+                assert name in a17_map, f"Missing aggregate map for {name}"
+                assert float(a17_map[name]) == pytest.approx(expected, abs=ABS_TOL, rel=0.0)
+                pytest.skip(f"checked against data/aggregates/assistments2017_summary.json; place {raw_name} in data/raw/ to recompute")
+            cache_key = "a17_rt" if raw_key == "a17_rt_hints" else "a17_eff"
+            if cache_key not in optional_raw_cache:
+                if raw_key == "a17_rt_hints":
+                    optional_raw_cache[cache_key] = _compute_a17_rt_raw(io.load_assistments_rt_hints(quiet=True)[0])
+                else:
+                    optional_raw_cache[cache_key] = _compute_a17_effortful_raw(io.load_assistments_effortful(quiet=True)[0])
+            assert optional_raw_cache[cache_key][name] == pytest.approx(expected, abs=ABS_TOL, rel=0.0)
             return
 
     pytest.fail(f"Unhandled metric row: {name} (status={status}, source={source})")
+
+
+def test_anchored_ndcg_at_k() -> None:
+    """Anchored NDCG@3 stops a single weak video (rel=1 of 3) from scoring 1.000."""
+    assert metrics.anchored_ndcg_at_k([1], k=3, max_rel=3.0) == pytest.approx(0.06704, abs=0.001)
+    assert metrics.anchored_ndcg_at_k([3, 3, 3], k=3, max_rel=3.0) == pytest.approx(1.0, abs=1e-9)
+    assert metrics.anchored_ndcg_at_k([], k=3, max_rel=3.0) == 0.0
+
+
+def test_cluster_rct_power_t() -> None:
+    """Exact df = 2*(c-1) noncentral-t power matches ANCOVA and DiD sizing targets."""
+    def min_c(sigma: float, icc: float) -> int:
+        return next(c for c in range(2, 200) if metrics.cluster_rct_power_t(c, 30, 0.08, sigma, icc) >= 0.80)
+    assert [min_c(0.22277, icc) for icc in (0.05, 0.10, 0.15)] == [11, 17, 23]
+    assert [min_c(0.28604, icc) for icc in (0.05, 0.10, 0.15)] == [18, 28, 37]
+
+
+def test_extension_aggregates_clean() -> None:
+    """All shipped aggregate files exclude raw ID fields and local filesystem paths."""
+    import json
+    import re
+
+    p_csv = REPO_ROOT / "data/aggregates/parakh2024_grade9_competencies.csv"
+    with p_csv.open("r", encoding="utf-8", newline="") as fh:
+        rows = list(csv.DictReader(fh))
+    assert len(rows) == 24
+    assert "mindtrace_topics" in rows[0]
+    ext = json.loads((REPO_ROOT / "data/aggregates/eda_modeling_extensions.json").read_text("utf-8"))
+    assert ext["parakh2024_meta"]["grade9_students"] == 852801
+    assert ext["eedi2020_confidence"]["n_rated"] == 346428
+    assert ext["a17_attempt2_recovery"]["no_hint_all"]["n"] == 32902
+    assert len(ext["a17_cold_start"]["no_hint_flag"]["curve"]) == 6
+
+    forbidden_paths = ("/usr/", "/home/", "/Users/", "C:\\", "corp.", ".googlers.", "localhost:")
+
+    def _walk_keys(obj: Any, path_str: str) -> None:
+        if isinstance(obj, dict):
+            for k, v in obj.items():
+                assert k.lower() not in {"uid", "sid", "user_id", "session_id", "uuid"}, (path_str, k)
+                _walk_keys(v, path_str)
+        elif isinstance(obj, list):
+            for item in obj:
+                _walk_keys(item, path_str)
+
+    agg_dir = REPO_ROOT / "data/aggregates"
+    for fpath in sorted(agg_dir.iterdir()):
+        if not fpath.is_file():
+            continue
+        raw_txt = fpath.read_text("utf-8")
+        for tok in forbidden_paths:
+            assert tok not in raw_txt, (fpath.name, tok)
+        assert not re.search(r'"(uid|sid|user_id|session_id|uuid)"\s*:', raw_txt), fpath.name
+        if fpath.suffix == ".csv":
+            with fpath.open("r", encoding="utf-8", newline="") as fh:
+                hdr = next(csv.reader(fh))
+            assert not ({h.lower() for h in hdr} & {"uid", "sid", "user_id", "session_id", "uuid"}), (fpath.name, hdr)
+        elif fpath.suffix == ".json":
+            _walk_keys(json.loads(raw_txt), fpath.name)

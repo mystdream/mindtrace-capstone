@@ -1,0 +1,25 @@
+subject,code,mindtrace_topics,national_pct,state_min_pct,state_min_name,state_max_pct,state_max_name,state_iqr_pct,n_states,description
+Mathematics,C-1.2,,39.0,28.0,Meghalaya,55.0,Punjab,5.5,36,"Discovers, identifies, and explores patterns in numbers and describes rules for their formation (e.g., multiples of 7, powers of 3, prime numbers), and explains relations between different patterns"
+Mathematics,C-1.4,m_int;m_frac,31.0,26.0,Mizoram,48.0,Punjab,3.25,36,"Explores and understands sets of numbers, such as whole numbers, fractions, integers, rational numbers, and real numbers, and their properties, and visualises them on the number line"
+Mathematics,C-1.5,,28.0,21.0,Mizoram,42.0,Punjab,4.0,36,Explores the idea of percentage and applies it to solve problems
+Mathematics,C-1.6,m_frac,31.0,23.0,Meghalaya,47.0,Punjab,5.5,36,Explores and applies fractions (both as ratios and in decimal form) in daily-life situations
+Mathematics,C-2.2,m_expr,44.0,35.0,Meghalaya,58.0,Punjab,6.5,36,Extends the representation of a number in the form of a variable or an algebraic expression using a variable
+Mathematics,C-2.3,m_expr,38.0,29.0,Meghalaya,56.0,Punjab,7.25,36,"Forms algebraic expressions using variables, coefficients, and constants and manipulates them through basic operations"
+Mathematics,C-2.5,m_expr;m_lineq,37.0,31.0,Gujarat,55.0,Punjab,3.25,36,Develops own methods to solve puzzles and problems using algebraic thinking
+Mathematics,C-3.2,,37.0,29.0,Meghalaya,52.0,Punjab,3.75,36,"Outlines the properties of lines, angles, triangles, quadrilaterals, and polygons and applies them to solve related problems"
+Mathematics,C-3.5,,40.0,33.0,Mizoram,56.0,Punjab,6.5,36,Understands congruence and similarity as it applies to geometric shapes and identifies similar and congruent triangles
+Mathematics,C-4.1,,39.0,30.0,Meghalaya,55.0,Punjab,5.25,36,"Discovers, understands, and uses formulae to determine the area of a square, triangle, parallelogram, and trapezium and develops strategies to find the areas of composite 2D shapes"
+Mathematics,C-5.1,,41.0,30.0,Meghalaya,57.0,Punjab,6.0,36,"Collects, organises, and interprets the data using measures of central tendencies such as average/mean, mode, and median"
+Mathematics,C-6.1,m_expr;m_lineq,29.0,20.0,Lakshadweep,39.0,Punjab,4.0,36,"Applies both inductive and deductive logic to formulate definitions and conjectures, evaluate and produce convincing arguments or proofs to turn these definitions and conjectures into theorems or correct statements, particularly in the areas of algebra, elementary number theory, and geometry"
+Science,C-1.1,s_matter;s_atom,36.0,24.0,Meghalaya,51.0,Punjab,6.25,36,"Classifies matter based on observable physical (solid, liquid, gas, shape, volume, density, transparent, opaque, translucent, magnetic, non-magnetic, conducting, non-conducting) and chemical (pure, impure; acid, base; metal, non-metal; element, compound) characteristics"
+Science,C-1.2,s_matter;s_atom,38.0,33.0,Lakshadweep,50.0,Chandigarh,4.75,36,Describes changes in matter (physical and chemical) and uses particulate nature to represent the properties of matter and the changes
+Science,C-1.4,s_matter;s_force,37.0,29.0,Meghalaya,48.0,Punjab,2.75,36,"Observes and explains the phenomena caused due to differences in pressure, temperature, and density (e.g., breathing, sinking-floating, water pumps in homes, cooling of things, formation of winds)"
+Science,C-2.1,s_motion,41.0,31.0,Meghalaya,56.0,Punjab,5.25,36,"Describes one-dimensional motion (uniform, nonuniform, horizontal, vertical) using physical measurements (position, speed, and changes in speed) through mathematical and diagrammatic representations"
+Science,C-2.2,,33.0,27.0,Meghalaya,47.0,Punjab,6.0,36,Describes how electricity works through manipulating different elements in simple circuits and demonstrates the heating and magnetic effects of electricity
+Science,C-2.3,,45.0,36.0,Uttar Pradesh,63.0,Kerala,8.25,36,Describes the properties of a magnet (natural and artificial; Earth as a magnet)
+Science,C-2.4,,41.0,30.0,Meghalaya,60.0,Kerala,6.25,36,"Demonstrates rectilinear propagation of light from different sources, verifies the laws of reflection through manipulation of light sources and objects and apparatus"
+Science,C-3.1,,47.0,34.0,Meghalaya,67.0,Kerala,9.5,36,"Describes the diversity of living things observed in the natural surroundings, including microscopic organisms"
+Science,C-3.2,,34.0,27.0,Meghalaya,49.0,Kerala,5.25,36,Distinguishes the characteristics of living organisms from non-living things
+Science,C-4.1,,53.0,40.0,Mizoram,70.0,Punjab,6.0,36,Undertakes a nutrition-based analysis of food components with special reference to Indian culinary practices and modern understanding of nutrition
+Science,C-4.3,,37.0,30.0,Tamil Nadu,50.0,Punjab,6.25,36,"Describes biological changes (growth, hormonal) during adolescence, and measures to ensure overall well-being"
+Science,C-7.3,s_motion,38.0,32.0,Meghalaya,52.0,Punjab,4.0,36,Represents real world events and relationships through diagrams and simple mathematical representations

@@ -104,6 +104,13 @@ def fit_em_bkt(
     us_key = user.astype(np.int64) * n_skills + skill
     order = np.argsort(us_key, kind="mergesort")
     ks, ys, sks = us_key[order], y[order], skill[order]
+    if len(ks) == 0:
+        return (
+            np.full(n_skills, 0.50),
+            np.full(n_skills, 0.12),
+            np.full(n_skills, 0.12),
+            np.full(n_skills, 0.22),
+        )
     starts = np.flatnonzero(np.r_[True, ks[1:] != ks[:-1]])
     ends = np.r_[starts[1:], len(ks)]
     seq_sk = sks[starts]

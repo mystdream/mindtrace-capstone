@@ -41,9 +41,15 @@ RAW_FILENAMES: dict[str, str] = {
 
 def find_repo_root(start: str | Path | None = None) -> Path:
     """Return the repository root containing ``data/`` and ``src/``."""
-    if start is not None:
-        return Path(start).resolve()
-    return REPO_ROOT
+    if start is None:
+        return REPO_ROOT
+    cur = Path(start).resolve()
+    if cur.is_file():
+        cur = cur.parent
+    for candidate in (cur, *cur.parents):
+        if (candidate / "data").is_dir() and (candidate / "src").is_dir():
+            return candidate
+    raise FileNotFoundError(f"Could not locate repository root (data/ and src/) from {start}")
 
 
 def _resolve_root(repo_root: str | Path | None) -> Path:

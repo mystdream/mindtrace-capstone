@@ -217,3 +217,32 @@ def summarize_gold_set(gold_df: pd.DataFrame) -> dict[str, Any]:
         "misses": missed_df[["id", "set", "problem", "error_type", "checker_error"]].to_dict("records"),
         "named_by_error_type": dict(sorted(named_counts.items(), key=lambda kv: (-kv[1], kv[0]))),
     }
+
+
+def anchored_ndcg_at_k(relevances: Iterable[float], k: int = 3, max_rel: float = 3.0) -> float:
+    """Compute NDCG@k normalized against k ideal slots at max_rel (prevents 1-item inflation)."""
+    vals = [float(r) for r in list(relevances)[:k]]
+    if k <= 0 or max_rel <= 0.0:
+        return 0.0
+    dcg = sum((2.0 ** r - 1.0) / math.log2(i + 2.0) for i, r in enumerate(vals))
+    idcg = sum((2.0 ** max_rel - 1.0) / math.log2(i + 2.0) for i in range(k))
+    return float(dcg / idcg) if idcg > 0.0 else 0.0
+
+
+def cluster_rct_power_t(
+    clusters_per_arm: int,
+    cluster_size: int,
+    effect: float,
+    sigma: float,
+    icc: float,
+    alpha: float = 0.05,
+) -> float:
+    """Two-arm cluster-RCT power using exact noncentral t with df = 2 * (c - 1)."""
+    if clusters_per_arm < 2 or cluster_size < 1 or sigma <= 0.0:
+        return 0.0
+    deff = 1.0 + (cluster_size - 1.0) * icc
+    se = sigma * math.sqrt(2.0 * deff / (clusters_per_arm * cluster_size))
+    df = 2 * (clusters_per_arm - 1)
+    t_crit = float(stats.t.ppf(1.0 - alpha / 2.0, df))
+    ncp = abs(effect) / se
+    return float(stats.nct.sf(t_crit, df, ncp) + stats.nct.cdf(-t_crit, df, ncp))

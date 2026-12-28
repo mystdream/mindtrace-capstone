@@ -1,0 +1,265 @@
+{
+  "schema_version": "eda_modeling_extensions_v1",
+  "note": "Compact count-only and summary-only aggregates derived from local datasets; zero raw rows, student IDs, or question text included.",
+  "parakh2024_meta": {
+    "source": "PARAKH Rashtriya Sarvekshan 2024 (NCERT official API and national report)",
+    "survey_date": "2024-12-04",
+    "grade9_students": 852801,
+    "grade9_schools": 31406,
+    "grade9_teachers": 121096,
+    "n_states_uts": 36,
+    "n_districts_api_tree": 783,
+    "n_districts_national_report": 781,
+    "headline_avg_pct": {
+      "Mathematics": 37,
+      "Science": 40
+    },
+    "unweighted_12_comp_mean_pct": {
+      "Mathematics": 36.17,
+      "Science": 40.0
+    }
+  },
+  "a17_cold_start": {
+    "source": "ASSISTments 2017 (US Math, Sep 2004 to May 2007), 5-fold learner-disjoint GroupKFold",
+    "method": "Online student ability theta updated on non-target items only; empirical-Bayes item difficulty estimated from k sampled training answers (prior strength 4.0) on eligible items with >= 80 training rows per fold.",
+    "no_hint_flag": {
+      "eval_rows": 136375,
+      "mean_elig_items_per_fold": 540.0,
+      "total_items": 2007,
+      "curve": [
+        {
+          "k": 0,
+          "auc": 0.6522,
+          "recovery_pct": 0.0
+        },
+        {
+          "k": 5,
+          "auc": 0.7019,
+          "recovery_pct": 49.8
+        },
+        {
+          "k": 10,
+          "auc": 0.7216,
+          "recovery_pct": 69.5
+        },
+        {
+          "k": 20,
+          "auc": 0.735,
+          "recovery_pct": 82.9
+        },
+        {
+          "k": 50,
+          "auc": 0.7456,
+          "recovery_pct": 93.5
+        },
+        {
+          "k": "full",
+          "auc": 0.7521,
+          "recovery_pct": 100.0
+        }
+      ]
+    },
+    "all_rows": {
+      "eval_rows": 188809,
+      "mean_elig_items_per_fold": 699.0,
+      "total_items": 2161,
+      "curve": [
+        {
+          "k": 0,
+          "auc": 0.7093,
+          "recovery_pct": 0.0
+        },
+        {
+          "k": 5,
+          "auc": 0.7656,
+          "recovery_pct": 58.8
+        },
+        {
+          "k": 10,
+          "auc": 0.7811,
+          "recovery_pct": 75.0
+        },
+        {
+          "k": 20,
+          "auc": 0.7918,
+          "recovery_pct": 86.2
+        },
+        {
+          "k": 50,
+          "auc": 0.8,
+          "recovery_pct": 94.7
+        },
+        {
+          "k": "full",
+          "auc": 0.805,
+          "recovery_pct": 100.0
+        }
+      ]
+    }
+  },
+  "eedi2020_confidence": {
+    "source": "Eedi NeurIPS 2020 Task 3/4 (UK Math); CC BY-NC-ND 4.0. Summary statistics only; zero raw rows redistributed.",
+    "caveat": "Independent of the 68.0% minute-truncated timestamp ties (same-row Confidence and IsCorrect pairs; 5-fold GroupKFold by student ID). Confidence is optional and self-selected (25.1% rated; 62.2% vs 50.9% accuracy).",
+    "n_rows": 1382727,
+    "n_students": 4918,
+    "n_items": 948,
+    "n_rated": 346428,
+    "rated_share": 0.2505,
+    "rated_acc": 0.622,
+    "unrated_acc": 0.509,
+    "ece_raw": 0.1868,
+    "ece_cal": 0.01346,
+    "bss_raw": -0.11748,
+    "bss_cal": 0.07684,
+    "brier_raw": 0.2627,
+    "brier_cal": 0.217,
+    "conf_auc": 0.6486,
+    "levels": [
+      {
+        "conf_pct": 0,
+        "n": 28733,
+        "n_correct": 9616,
+        "obs_acc": 0.3347,
+        "cal_pred": 0.3383,
+        "ci_lo": 0.3292,
+        "ci_hi": 0.3401
+      },
+      {
+        "conf_pct": 25,
+        "n": 17405,
+        "n_correct": 6745,
+        "obs_acc": 0.3875,
+        "cal_pred": 0.4041,
+        "ci_lo": 0.3803,
+        "ci_hi": 0.3948
+      },
+      {
+        "conf_pct": 50,
+        "n": 53043,
+        "n_correct": 25644,
+        "obs_acc": 0.4835,
+        "cal_pred": 0.5004,
+        "ci_lo": 0.4792,
+        "ci_hi": 0.4877
+      },
+      {
+        "conf_pct": 75,
+        "n": 87778,
+        "n_correct": 56628,
+        "obs_acc": 0.6451,
+        "cal_pred": 0.6196,
+        "ci_lo": 0.642,
+        "ci_hi": 0.6483
+      },
+      {
+        "conf_pct": 100,
+        "n": 159469,
+        "n_correct": 116848,
+        "obs_acc": 0.7327,
+        "cal_pred": 0.7398,
+        "ci_lo": 0.7306,
+        "ci_hi": 0.7349
+      }
+    ],
+    "quartiles": [
+      {
+        "quartile": "Q1 (Lowest)",
+        "n_students": 997,
+        "n_rated": 62227,
+        "mean_conf_pct": 63.9,
+        "rated_acc_pct": 45.23,
+        "overconf_pp": 18.67,
+        "n_conf100": 21555,
+        "p_wrong_conf100": 0.44528,
+        "p_wrong_conf100_ci": [
+          0.4231,
+          0.4661
+        ]
+      },
+      {
+        "quartile": "Q2",
+        "n_students": 996,
+        "n_rated": 63871,
+        "mean_conf_pct": 70.81,
+        "rated_acc_pct": 54.64,
+        "overconf_pp": 16.17,
+        "n_conf100": 27604,
+        "p_wrong_conf100": 0.350203,
+        "p_wrong_conf100_ci": [
+          0.3314,
+          0.3747
+        ]
+      },
+      {
+        "quartile": "Q3",
+        "n_students": 996,
+        "n_rated": 67557,
+        "mean_conf_pct": 74.57,
+        "rated_acc_pct": 63.39,
+        "overconf_pp": 11.19,
+        "n_conf100": 31388,
+        "p_wrong_conf100": 0.269466,
+        "p_wrong_conf100_ci": [
+          0.2548,
+          0.2825
+        ]
+      },
+      {
+        "quartile": "Q4 (Highest)",
+        "n_students": 996,
+        "n_rated": 94028,
+        "mean_conf_pct": 82.01,
+        "rated_acc_pct": 76.83,
+        "overconf_pp": 5.18,
+        "n_conf100": 53042,
+        "p_wrong_conf100": 0.160967,
+        "p_wrong_conf100_ci": [
+          0.1461,
+          0.1749
+        ]
+      }
+    ],
+    "quartile_eligibility": "3,985 of 4,918 students who are partial raters with >= 10 unrated answers (287,683 rated rows; 133,589 rows at 100% confidence), ranked on unrated accuracy to avoid circularity with the rated rows."
+  },
+  "a17_attempt2_recovery": {
+    "source": "ASSISTments 2017 response-time and hints extract (attempt_count == 2)",
+    "caveat": "In this dataset, hint-flagged rows are auto-scored 0 (see used_hint == 1 count), so only unflagged rows reflect independent retry accuracy.",
+    "no_hint_all": {
+      "n": 32902,
+      "correct": 15292,
+      "acc": 0.4648
+    },
+    "no_hint_mcq": {
+      "n": 12785,
+      "correct": 5932,
+      "acc": 0.464
+    },
+    "no_hint_open": {
+      "n": 20117,
+      "correct": 9360,
+      "acc": 0.4653
+    },
+    "hinted_all": {
+      "n": 71315,
+      "correct": 3,
+      "acc": 0.0
+    }
+  },
+  "a17_km_reference": {
+    "source": "ASSISTments 2017 student-skill sequences (n = 64,333)",
+    "caveat": "Reference only; censoring is heavy in the tail (344 of 64,333 pairs still at risk at t = 22 for the 0.85 cutoff) and median drops when removing hint-flagged rows.",
+    "n_pairs": 64333,
+    "cutoff_085": {
+      "naive_med": 2,
+      "km_med": 22,
+      "at_risk_at_med": 344,
+      "at_risk_pct": 0.53
+    },
+    "cutoff_080": {
+      "naive_med": 2,
+      "km_med": 16,
+      "at_risk_at_med": 805,
+      "at_risk_pct": 1.25
+    }
+  }
+}
