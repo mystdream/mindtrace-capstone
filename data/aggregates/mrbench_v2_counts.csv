@@ -1,0 +1,10 @@
+tutor,n_rated,reveal_yes_count,reveal_yes_rate,reveal_correct_count,reveal_wrong_count,guidance_yes_count,guidance_yes_rate,unique_conversations,dedup_first_reveal_count,attribution
+GPT4,200,90,0.45000,85,5,154,0.77000,195,87,MRBench V2 (CC BY-SA 4.0); 195 unique conversations total (5 repeated Bridge IDs)
+Gemini,200,15,0.07500,12,3,118,0.59000,195,14,MRBench V2 (CC BY-SA 4.0); 195 unique conversations total (5 repeated Bridge IDs)
+Sonnet,200,6,0.03000,6,0,125,0.62500,195,6,MRBench V2 (CC BY-SA 4.0); 195 unique conversations total (5 repeated Bridge IDs)
+Llama31405B,200,35,0.17500,34,1,156,0.78000,195,34,MRBench V2 (CC BY-SA 4.0); 195 unique conversations total (5 repeated Bridge IDs)
+Llama318B,200,46,0.23000,38,8,92,0.46000,195,43,MRBench V2 (CC BY-SA 4.0); 195 unique conversations total (5 repeated Bridge IDs)
+Mistral,200,23,0.11500,20,3,129,0.64500,195,22,MRBench V2 (CC BY-SA 4.0); 195 unique conversations total (5 repeated Bridge IDs)
+Phi3,200,41,0.20500,33,8,35,0.17500,195,37,MRBench V2 (CC BY-SA 4.0); 195 unique conversations total (5 repeated Bridge IDs)
+Expert,200,4,0.02000,4,0,144,0.72000,195,4,MRBench V2 (CC BY-SA 4.0); 195 unique conversations total (5 repeated Bridge IDs)
+Novice,55,6,0.10909,5,1,7,0.12727,50,6,MRBench V2 (CC BY-SA 4.0); 195 unique conversations total (5 repeated Bridge IDs)

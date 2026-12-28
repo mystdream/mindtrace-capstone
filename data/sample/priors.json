@@ -1,0 +1,135 @@
+{
+ "source": "ASSISTments 2009 skill-builder (corrected), original first attempts",
+ "method": "BKT EM (Baum-Welch), pG/pS<=0.3; 5-fold CV grouped by student",
+ "concepts": {
+  "s_motion": {
+   "pL0": 0.628,
+   "pT": 0.106,
+   "pG": 0.3,
+   "pS": 0.3,
+   "n_users": 690,
+   "n_responses": 4053,
+   "cv_auc": 0.5619,
+   "cv_auc_v1_defaults": 0.5705,
+   "cv_rmse": 0.4926,
+   "cv_rmse_v1_defaults": 0.5152,
+   "skills": [
+    "Unit Rate",
+    "Unit Conversion Within a System",
+    "Rate"
+   ],
+   "provenance": "fitted (US-curriculum proxy)",
+   "at_bound": [
+    "pG",
+    "pS"
+   ]
+  },
+  "m_frac": {
+   "pL0": 0.77,
+   "pT": 0.131,
+   "pG": 0.3,
+   "pS": 0.143,
+   "n_users": 1596,
+   "n_responses": 15813,
+   "cv_auc": 0.6355,
+   "cv_auc_v1_defaults": 0.6378,
+   "cv_rmse": 0.3934,
+   "cv_rmse_v1_defaults": 0.4116,
+   "skills": [
+    "Addition and Subtraction Fractions",
+    "Ordering Fractions"
+   ],
+   "provenance": "fitted (US-curriculum proxy)",
+   "at_bound": [
+    "pG"
+   ]
+  },
+  "m_expr": {
+   "pL0": 0.335,
+   "pT": 0.145,
+   "pG": 0.282,
+   "pS": 0.298,
+   "n_users": 92,
+   "n_responses": 396,
+   "cv_auc": 0.5834,
+   "cv_auc_v1_defaults": 0.5972,
+   "cv_rmse": 0.494,
+   "cv_rmse_v1_defaults": 0.5023,
+   "skills": [
+    "Algebraic Simplification",
+    "Distributive Property",
+    "Algebraic Solving"
+   ],
+   "provenance": "fitted, LOW DATA - shrink toward SME prior",
+   "at_bound": []
+  },
+  "m_int": {
+   "pL0": 0.829,
+   "pT": 0.027,
+   "pG": 0.3,
+   "pS": 0.186,
+   "n_users": 1299,
+   "n_responses": 17933,
+   "cv_auc": 0.6329,
+   "cv_auc_v1_defaults": 0.6148,
+   "cv_rmse": 0.4314,
+   "cv_rmse_v1_defaults": 0.4524,
+   "skills": [
+    "Addition and Subtraction Integers",
+    "Multiplication and Division Integers"
+   ],
+   "provenance": "fitted (US-curriculum proxy)",
+   "at_bound": [
+    "pG"
+   ]
+  },
+  "m_lineq": {
+   "pL0": 0.762,
+   "pT": 0.058,
+   "pG": 0.3,
+   "pS": 0.244,
+   "n_users": 1011,
+   "n_responses": 19881,
+   "cv_auc": 0.5802,
+   "cv_auc_v1_defaults": 0.6049,
+   "cv_rmse": 0.4468,
+   "cv_rmse_v1_defaults": 0.4682,
+   "skills": [
+    "Equation Solving Two or Fewer Steps",
+    "Equation Solving More Than Two Steps"
+   ],
+   "provenance": "fitted (US-curriculum proxy)",
+   "at_bound": [
+    "pG"
+   ]
+  },
+  "s_force": {
+   "pL0": 0.35,
+   "pT": 0.12,
+   "pG": 0.2,
+   "pS": 0.1,
+   "provenance": "SME prior (no behavioural data)"
+  },
+  "s_matter": {
+   "pL0": 0.35,
+   "pT": 0.12,
+   "pG": 0.2,
+   "pS": 0.1,
+   "provenance": "SME prior (no behavioural data)"
+  },
+  "s_atom": {
+   "pL0": 0.35,
+   "pT": 0.12,
+   "pG": 0.2,
+   "pS": 0.1,
+   "provenance": "SME prior (no behavioural data)"
+  }
+ },
+ "effort_gate": {
+  "threshold_ms": 2500,
+  "fast_accuracy": 0.5753,
+  "fast_n": 219,
+  "normal_accuracy": 0.7294,
+  "normal_n": 57857
+ }
+}

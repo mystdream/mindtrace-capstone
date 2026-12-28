@@ -1,0 +1,9 @@
+topic,candidate_count,rated_count
+m_int,3,0
+m_frac,2,0
+m_expr,3,0
+m_lineq,2,0
+s_motion,2,0
+s_force,2,0
+s_matter,1,0
+s_atom,2,0

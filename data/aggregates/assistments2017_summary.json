@@ -1,0 +1,238 @@
+{
+  "source": "ASSISTments 2017 (US Math); derived aggregates only, no raw student rows",
+  "method": "Learner-disjoint 5-fold GroupKFold CV; online 1PL Rasch (C=1.0 L-BFGS on float32 design matrix, causal online theta step 0.45 / (1 + 0.05 * (t + 1))); fitted per-skill EM-BKT (n_iter=10, max_len=40, min_seq=20); fixed BKT (0.30, 0.12, 0.10, 0.25); rank Mann-Whitney U within (fold, item).",
+  "effortful_timestamp_range_utc": [
+    "2004-09-17",
+    "2007-05-26"
+  ],
+  "rt_and_hints_has_timestamp_column": false,
+  "timestamp_note": "The 2004-09-17 to 2007-05-26 span comes from the timestamp column of assistments2017_effortful.parquet. The response-time file assistments2017_rt_and_hints.parquet has no timestamp column.",
+  "used_hint_count": 80443,
+  "used_hint_correct": 3,
+  "no_hint_flag_with_hint_count_gt0": 744,
+  "cv_all": {
+    "n_rows": 234552,
+    "n_students": 1709,
+    "n_items": 2161,
+    "n_skills": 100,
+    "base_rate": 0.33777,
+    "fold_sizes": [
+      46912,
+      46910,
+      46911,
+      46910,
+      46909
+    ],
+    "models": {
+      "em_bkt": {
+        "oof_auc": 0.72135,
+        "fold_aucs": [
+          0.71818,
+          0.7125,
+          0.72477,
+          0.72924,
+          0.72251
+        ],
+        "oof_log_loss": 0.57069,
+        "oof_ece": 0.01677
+      },
+      "online_1pl_rasch": {
+        "oof_auc": 0.83301,
+        "fold_aucs": [
+          0.82754,
+          0.82933,
+          0.83472,
+          0.83955,
+          0.83358
+        ],
+        "oof_log_loss": 0.46775,
+        "oof_ece": 0.00921
+      },
+      "fixed_bkt": {
+        "oof_auc": 0.69539,
+        "fold_aucs": [
+          0.69207,
+          0.68578,
+          0.70312,
+          0.70342,
+          0.69194
+        ],
+        "oof_log_loss": 0.64246,
+        "oof_ece": 0.14197
+      },
+      "rasch_b_only": {
+        "oof_auc": 0.77524,
+        "fold_aucs": [
+          0.76705,
+          0.7721,
+          0.77569,
+          0.78215,
+          0.78005
+        ],
+        "oof_log_loss": 0.52759,
+        "oof_ece": 0.02772
+      },
+      "ability_only_theta": {
+        "oof_auc": 0.7172,
+        "fold_aucs": [
+          0.71921,
+          0.70622,
+          0.7237,
+          0.72751,
+          0.70698
+        ],
+        "oof_log_loss": 0.57105,
+        "oof_ece": 0.01916
+      }
+    }
+  },
+  "cv_no_hint_flag": {
+    "n_rows": 154109,
+    "n_students": 1708,
+    "n_items": 2007,
+    "n_skills": 100,
+    "base_rate": 0.51406,
+    "fold_sizes": [
+      30822,
+      30822,
+      30822,
+      30822,
+      30821
+    ],
+    "models": {
+      "em_bkt": {
+        "oof_auc": 0.65757,
+        "fold_aucs": [
+          0.65864,
+          0.6557,
+          0.65503,
+          0.65732,
+          0.66193
+        ],
+        "oof_log_loss": 0.65342,
+        "oof_ece": 0.00438
+      },
+      "online_1pl_rasch": {
+        "oof_auc": 0.76039,
+        "fold_aucs": [
+          0.75712,
+          0.7583,
+          0.75821,
+          0.75971,
+          0.76826
+        ],
+        "oof_log_loss": 0.58127,
+        "oof_ece": 0.00985
+      },
+      "fixed_bkt": {
+        "oof_auc": 0.60354,
+        "fold_aucs": [
+          0.60045,
+          0.60142,
+          0.60054,
+          0.60167,
+          0.6134
+        ],
+        "oof_log_loss": 0.69725,
+        "oof_ece": 0.06685
+      },
+      "rasch_b_only": {
+        "oof_auc": 0.70216,
+        "fold_aucs": [
+          0.71211,
+          0.70372,
+          0.69811,
+          0.70594,
+          0.69211
+        ],
+        "oof_log_loss": 0.62858,
+        "oof_ece": 0.03903
+      },
+      "ability_only_theta": {
+        "oof_auc": 0.6465,
+        "fold_aucs": [
+          0.63222,
+          0.64188,
+          0.64314,
+          0.64325,
+          0.66857
+        ],
+        "oof_log_loss": 0.65929,
+        "oof_ece": 0.01774
+      }
+    }
+  },
+  "within_item_no_hint_flag": {
+    "guard": "n_pos >= 5, n_neg >= 5, n >= 20 within (fold, item)",
+    "total_items_in_cohort": 2007,
+    "total_rows_in_cohort": 154109,
+    "within_fold_total_pairs": 1186403759,
+    "within_item_pair_share_all": 0.0016,
+    "cross_item_pair_share_all": 0.9984,
+    "online_1pl_rasch": {
+      "strata": 2560,
+      "items": 565,
+      "students": 1706,
+      "rows": 132035,
+      "row_share": 0.85676,
+      "pairs": 1858873,
+      "pair_weighted_auc": 0.66109,
+      "row_weighted_auc": 0.66852,
+      "macro_auc": 0.67696,
+      "fold_pair_weighted_aucs": [
+        0.64857,
+        0.65506,
+        0.64975,
+        0.66484,
+        0.68804
+      ]
+    },
+    "ability_only_theta_pair_weighted_auc": 0.65065,
+    "rasch_b_only_pair_weighted_auc": 0.5
+  },
+  "fast_first_attempts": {
+    "total_rows": 340917,
+    "first_attempts": 236700,
+    "under_2500ms": 11547,
+    "under_2500ms_with_hint_flag": 10633,
+    "under_2500ms_with_hint_flag_rate": 0.92085,
+    "under_2500ms_no_hint_flag": 914,
+    "sb_effortful_zero_first_attempts": 2148,
+    "unflagged_mcq_under_2500ms": {
+      "correct": 86,
+      "n": 313,
+      "rate": 0.27476,
+      "wilson_95": [
+        0.22826,
+        0.32672
+      ]
+    },
+    "unflagged_mcq_ge_2500ms": {
+      "correct": 33566,
+      "n": 66784,
+      "rate": 0.50261,
+      "wilson_95": [
+        0.49881,
+        0.5064
+      ]
+    },
+    "unflagged_open_under_2500ms": {
+      "correct": 228,
+      "n": 601,
+      "rate": 0.37937,
+      "wilson_95": [
+        0.34146,
+        0.41881
+      ]
+    },
+    "unflagged_open_ge_2500ms": {
+      "correct": 45433,
+      "n": 86731,
+      "rate": 0.52384,
+      "wilson_95": [
+        0.52051,
+        0.52716
+      ]
+    }
+  }
+}

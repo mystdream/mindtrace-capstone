@@ -1,0 +1,76 @@
+id,set,problem,steps,error_type,broken_step,checker_broken_step,checker_error,checker_marks,checker_total
+G01,core,2(x + 6) = 18,2x + 12 = 18 ; 2x = 6 ; x = 3,none,,,none,3,3
+G02,core,6x + 2 = 56,6x = 54 ; x = 9,none,,,none,2,2
+G03,core,3(x + 9) = 30,3x + 27 = 30 ; 3x = 3 ; x = 1,none,,,none,3,3
+G04,core,6x + 9 = 57,6x = 48 ; x = 8,none,,,none,2,2
+G05,core,5(x + 8) = 30,5x + 40 = 30 ; 5x = -10 ; x = -2,none,,,none,3,3
+G06,core,2x + 2 = -6,2x = -8 ; x = -4,none,,,none,2,2
+G07,core,4(x + 2) = 16,4x + 8 = 16 ; 4x = 8 ; x = 2,none,,,none,3,3
+G08,core,2x + 8 = 18,2x = 10 ; x = 5,none,,,none,2,2
+G09,core,4(x + 4) = 20,4x + 16 = 20 ; 4x = 4 ; x = 1,none,,,none,3,3
+G10,core,4x + 6 = 42,4x = 36 ; x = 9,none,,,none,2,2
+G11,core,4(x + 7) = 33,4x + 7 = 33 ; 4x = 26 ; x = 13/2,expr_distribute_first,1,1,expr_distribute_first,1,3
+G12,core,6(x + 2) = 33,6x + 2 = 33 ; 6x = 31 ; x = 31/6,expr_distribute_first,1,1,expr_distribute_first,1,3
+G13,core,4(x + 2) = 27,4x + 2 = 27 ; 4x = 25 ; x = 25/4,expr_distribute_first,1,1,expr_distribute_first,1,3
+G14,core,6(x + 5) = 19,6x + 5 = 19 ; 6x = 14 ; x = 7/3,expr_distribute_first,1,1,expr_distribute_first,1,3
+G15,core,5(x + 3) = 38,5x + 3 = 38 ; 5x = 35 ; x = 7,expr_distribute_first,1,1,expr_distribute_first,1,3
+G16,core,6(x + 5) = 10,6x + 5 = 10 ; 6x = 5 ; x = 5/6,expr_distribute_first,1,1,expr_distribute_first,1,3
+G17,core,4(x + 6) = 24,4x + 6 = 24 ; 4x = 18 ; x = 9/2,expr_distribute_first,1,1,expr_distribute_first,1,3
+G18,core,5(x + 2) = 22,5x + 2 = 22 ; 5x = 20 ; x = 4,expr_distribute_first,1,1,expr_distribute_first,1,3
+G19,core,6(x + 9) = 25,6x + 9 = 25 ; 6x = 16 ; x = 8/3,expr_distribute_first,1,1,expr_distribute_first,1,3
+G20,core,2(x + 7) = 26,2x + 7 = 26 ; 2x = 19 ; x = 19/2,expr_distribute_first,1,1,expr_distribute_first,1,3
+G21,core,6(x - 8) = 22,6x + 48 = 22 ; 6x = -26 ; x = -13/3,expr_distribute_sign,1,1,expr_distribute_sign,1,3
+G22,core,6(x - 5) = 37,6x + 30 = 37 ; 6x = 7 ; x = 7/6,expr_distribute_sign,1,1,expr_distribute_sign,1,3
+G23,core,5(x - 8) = 26,5x + 40 = 26 ; 5x = -14 ; x = -14/5,expr_distribute_sign,1,1,expr_distribute_sign,1,3
+G24,core,6(x - 1) = 28,6x + 6 = 28 ; 6x = 22 ; x = 11/3,expr_distribute_sign,1,1,expr_distribute_sign,1,3
+G25,core,3(x - 3) = 36,3x + 9 = 36 ; 3x = 27 ; x = 9,expr_distribute_sign,1,1,expr_distribute_sign,1,3
+G26,core,2(x - 9) = 38,2x + 18 = 38 ; 2x = 20 ; x = 10,expr_distribute_sign,1,1,expr_distribute_sign,1,3
+G27,core,2(x - 7) = 25,2x + 14 = 25 ; 2x = 11 ; x = 11/2,expr_distribute_sign,1,1,expr_distribute_sign,1,3
+G28,core,3(x - 8) = 38,3x + 24 = 38 ; 3x = 14 ; x = 14/3,expr_distribute_sign,1,1,expr_distribute_sign,1,3
+G29,core,3(x - 2) = 30,3x + 6 = 30 ; 3x = 24 ; x = 8,expr_distribute_sign,1,1,expr_distribute_sign,1,3
+G30,core,5(x - 8) = 32,5x + 40 = 32 ; 5x = -8 ; x = -8/5,expr_distribute_sign,1,1,expr_distribute_sign,1,3
+G31,core,6x + 5 = 27,6x = 32 ; x = 16/3,lineq_inverse_op,1,1,lineq_inverse_op,0.5,2
+G32,core,5(x + 5) = 27,5x + 25 = 27 ; 5x = 52 ; x = 52/5,lineq_inverse_op,2,2,lineq_inverse_op,1.5,3
+G33,core,6x + 8 = 35,6x = 43 ; x = 43/6,lineq_inverse_op,1,1,lineq_inverse_op,0.5,2
+G34,core,5(x + 7) = 16,5x + 35 = 16 ; 5x = 51 ; x = 51/5,lineq_inverse_op,2,2,lineq_inverse_op,1.5,3
+G35,core,4x + 5 = 10,4x = 15 ; x = 15/4,lineq_inverse_op,1,1,lineq_inverse_op,0.5,2
+G36,core,2(x + 3) = 30,2x + 6 = 30 ; 2x = 36 ; x = 18,lineq_inverse_op,2,2,lineq_inverse_op,1.5,3
+G37,core,6x + 8 = 35,6x = 43 ; x = 43/6,lineq_inverse_op,1,1,lineq_inverse_op,0.5,2
+G38,core,6(x + 8) = 21,6x + 48 = 21 ; 6x = 69 ; x = 23/2,lineq_inverse_op,2,2,lineq_inverse_op,1.5,3
+G39,core,3x + 5 = 32,3x = 37 ; x = 37/3,lineq_inverse_op,1,1,lineq_inverse_op,0.5,2
+G40,core,5(x + 8) = 26,5x + 40 = 26 ; 5x = 66 ; x = 66/5,lineq_inverse_op,2,2,lineq_inverse_op,1.5,3
+G41,core,5x + 7 = 27,5x = 20 ; x = 20,lineq_forget_divide,2,2,lineq_forget_divide,1,2
+G42,core,2x + 5 = 20,2x = 15 ; x = 15,lineq_forget_divide,2,2,lineq_forget_divide,1,2
+G43,core,5x + 2 = 24,5x = 22 ; x = 22,lineq_forget_divide,2,2,lineq_forget_divide,1,2
+G44,core,6x + 5 = 24,6x = 19 ; x = 19,lineq_forget_divide,2,2,lineq_forget_divide,1,2
+G45,core,3x + 7 = 36,3x = 29 ; x = 29,lineq_forget_divide,2,2,lineq_forget_divide,1,2
+G46,core,5x + 2 = 30,5x = 28 ; x = 28,lineq_forget_divide,2,2,lineq_forget_divide,1,2
+G47,core,4x + 8 = 21,4x = 13 ; x = 13,lineq_forget_divide,2,2,lineq_forget_divide,1,2
+G48,core,2x + 4 = 33,2x = 29 ; x = 29,lineq_forget_divide,2,2,lineq_forget_divide,1,2
+G49,core,5x + 3 = 24,5x = 21 ; x = 21,lineq_forget_divide,2,2,lineq_forget_divide,1,2
+G50,core,2x + 2 = 10,2x = 8 ; x = 8,lineq_forget_divide,2,2,lineq_forget_divide,1,2
+G51,core,5x + 9 = 39,5x = 31 ; x = 31/5,careless,1,1,careless,0.5,2
+G52,core,6x + 4 = 17,6x = 14 ; x = 7/3,careless,1,1,careless,0.5,2
+G53,core,6x + 1 = 34,6x = 32 ; x = 16/3,careless,1,1,careless,0.5,2
+G54,core,4x + 3 = 10,4x = 6 ; x = 3/2,careless,1,1,careless,0.5,2
+G55,core,6x + 8 = 32,6x = 26 ; x = 13/3,careless,1,1,careless,0.5,2
+G56,core,6x + 4 = 25,6x = 23 ; x = 23/6,careless,1,1,careless,0.5,2
+G57,core,6x + 9 = 19,6x = 11 ; x = 11/6,careless,1,1,careless,0.5,2
+G58,core,5x + 3 = 39,5x = 38 ; x = 38/5,careless,1,1,careless,0.5,2
+G59,core,6x + 5 = 26,6x = 24 ; x = 4,careless,1,1,careless,0.5,2
+G60,core,5x + 3 = 26,5x = 25 ; x = 5,careless,1,1,careless,0.5,2
+S01,stretch,-5(x - 1) = 8,-5x - 5 = 8 ; -5x = 13 ; x = -13/5,expr_distribute_sign,1,1,expr_distribute_sign,1,3
+S02,stretch,-5(x - 1) = 6,-5x - 5 = 6 ; -5x = 11 ; x = -11/5,expr_distribute_sign,1,1,expr_distribute_sign,1,3
+S03,stretch,-4(x - 6) = 16,-4x - 24 = 16 ; -4x = 40 ; x = -10,expr_distribute_sign,1,1,expr_distribute_sign,1,3
+S04,stretch,-2(x - 1) = 20,-2x - 2 = 20 ; -2x = 22 ; x = -11,expr_distribute_sign,1,1,expr_distribute_sign,1,3
+S05,stretch,6x + 3 = 3x + 24,9x + 3 = 24 ; 9x = 21 ; x = 7/3,lineq_inverse_op,1,1,lineq_inverse_op,1,3
+S06,stretch,6x + 4 = 1x + 24,7x + 4 = 24 ; 7x = 20 ; x = 20/7,lineq_inverse_op,1,1,lineq_inverse_op,1,3
+S07,stretch,5x + 5 = 1x + 26,6x + 5 = 26 ; 6x = 21 ; x = 7/2,lineq_inverse_op,1,1,lineq_inverse_op,1,3
+S08,stretch,5x + 5 = 2x + 20,7x + 5 = 20 ; 7x = 15 ; x = 15/7,lineq_inverse_op,1,1,lineq_inverse_op,1,3
+S09,stretch,-5x = 25,x = 5,int_sign_rules,1,1,int_sign_rules,0,1
+S10,stretch,-2x = 16,x = 8,int_sign_rules,1,1,int_sign_rules,0,1
+S11,stretch,-2x = 10,x = 5,int_sign_rules,1,1,int_sign_rules,0,1
+S12,stretch,x/3 + 1 = 15,x + 1 = 45 ; x = 44,partial_multiply (no rule yet),1,1,careless,0.5,2
+S13,stretch,x/2 + 4 = 10,x + 4 = 20 ; x = 16,partial_multiply (no rule yet),1,1,careless,0.5,2
+S14,stretch,x/5 + 6 = 7,x + 6 = 35 ; x = 29,partial_multiply (no rule yet),1,1,careless,0.5,2
+S15,stretch,x/3 + 6 = 15,x + 6 = 45 ; x = 39,partial_multiply (no rule yet),1,1,careless,0.5,2

@@ -1,0 +1,156 @@
+{
+  "snapshot_date": "2026-12-24",
+  "source": "Anonymous site event log snapshot (24 Dec 2026); raw log excluded for privacy",
+  "event_count": 151,
+  "date_range_utc": [
+    "2026-12-07",
+    "2026-12-20"
+  ],
+  "unique_users": 4,
+  "unique_sessions": 9,
+  "total_answers": 24,
+  "correct_answers": 12,
+  "incorrect_answers": 12,
+  "effortful_answers": 19,
+  "rushed_answers": 5,
+  "generated_answers": 20,
+  "imported_answers_missing_source": 4,
+  "event_type_counts": {
+    "answer": 24,
+    "checker_run": 8,
+    "checker_to_tutor": 2,
+    "diagnostic_complete": 2,
+    "diagnostic_start": 3,
+    "grade_change": 1,
+    "guided_start": 3,
+    "lesson_beat": 5,
+    "onboarding_complete": 1,
+    "page_view": 92,
+    "practice_level": 1,
+    "session_start": 9
+  },
+  "planned_unlogged_event_counts": {
+    "flashcards_done": 0,
+    "flashcards_view": 0,
+    "guided_complete": 0,
+    "guided_hint": 0,
+    "guided_turn": 0,
+    "quiz_complete": 0,
+    "upload": 0,
+    "video_play": 0
+  },
+  "diagnostic_starts": 3,
+  "diagnostic_completions": 2,
+  "diagnostic_abandoned": 1,
+  "checker_runs": 8,
+  "checker_runs_unique_users": 1,
+  "checker_runs_unique_sessions": 1,
+  "checker_to_tutor": 2,
+  "guided_start": 3,
+  "guided_start_by_entry": {
+    "checker": 2,
+    "chip": 1
+  },
+  "guided_start_by_mode": {
+    "problem": 3
+  },
+  "completed_diagnostics": [
+    {
+      "id": "diag_1",
+      "kind": "course",
+      "start_grade": 8,
+      "end_grade": 8,
+      "grade_switched": false,
+      "questions_total": 12,
+      "round1_total": 6,
+      "round1_correct": 4,
+      "round1_effortful": 4,
+      "round1_rushed": 2,
+      "round2_total": 6,
+      "round2_correct": 3,
+      "round2_effortful": 4,
+      "round2_rushed": 2,
+      "counted_correct": 7,
+      "logged_correct": 3,
+      "logged_matches_round2_only": true,
+      "duration_s": 83,
+      "round1_interleaved": true,
+      "round2_interleaved": true,
+      "topics_served_count": 6,
+      "topics_served_grade8_set": true,
+      "topics_served": [
+        "m_expr",
+        "m_frac",
+        "m_int",
+        "m_lineq",
+        "s_force",
+        "s_matter"
+      ],
+      "round1_topic_order": [
+        "m_int",
+        "s_force",
+        "m_lineq",
+        "m_expr",
+        "s_matter",
+        "m_frac"
+      ],
+      "round2_topic_order": [
+        "m_int",
+        "s_force",
+        "m_expr",
+        "m_frac",
+        "m_lineq",
+        "s_matter"
+      ]
+    },
+    {
+      "id": "diag_2",
+      "kind": "course",
+      "start_grade": 8,
+      "end_grade": 9,
+      "grade_switched": true,
+      "questions_total": 12,
+      "round1_total": 6,
+      "round1_correct": 5,
+      "round1_effortful": 6,
+      "round1_rushed": 0,
+      "round2_total": 6,
+      "round2_correct": 0,
+      "round2_effortful": 5,
+      "round2_rushed": 1,
+      "counted_correct": 5,
+      "logged_correct": 0,
+      "logged_matches_round2_only": true,
+      "duration_s": 140,
+      "round1_interleaved": true,
+      "round2_interleaved": true,
+      "topics_served_count": 6,
+      "topics_served_grade8_set": true,
+      "topics_served": [
+        "m_expr",
+        "m_frac",
+        "m_int",
+        "m_lineq",
+        "s_force",
+        "s_matter"
+      ],
+      "round1_topic_order": [
+        "m_int",
+        "m_frac",
+        "m_expr",
+        "s_matter",
+        "m_lineq",
+        "s_force"
+      ],
+      "round2_topic_order": [
+        "m_int",
+        "m_expr",
+        "m_frac",
+        "s_force",
+        "m_lineq",
+        "s_matter"
+      ]
+    }
+  ],
+  "note": "Aggregated counts only; no user IDs, session IDs, item IDs, or free text. Both completed diagnostics logged a score equal to round 2 only, and both served 1 question per topic across the 6 Grade 8 topics in round 1 before repeating in round 2."
+}
